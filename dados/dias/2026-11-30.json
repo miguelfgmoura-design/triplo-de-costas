@@ -541,7 +541,7 @@
    "id": 3,
    "nome": "Queta's magic",
    "abrev": "QM",
-   "pontos": 241.0,
+   "pontos": 237.0,
    "jogos": 6,
    "jogadores": [
     {
@@ -648,13 +648,13 @@
       4,
       11
      ],
-     "pontos": 20.5,
+     "pontos": 18.5,
      "jogou": true,
      "tinha_jogo": true,
      "linha": {
       "min": 21,
       "pts": 12,
-      "res": 5,
+      "res": 4,
       "ast": 2,
       "rb": 0,
       "dl": 0,
@@ -672,13 +672,13 @@
       5,
       11
      ],
-     "pontos": 33.5,
+     "pontos": 31.5,
      "jogou": true,
      "tinha_jogo": true,
      "linha": {
       "min": 28,
       "pts": 12,
-      "res": 2,
+      "res": 1,
       "ast": 8,
       "rb": 1,
       "dl": 0,
