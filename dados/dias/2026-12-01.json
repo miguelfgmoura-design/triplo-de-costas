@@ -256,7 +256,7 @@
    "id": 2,
    "nome": "Lisbon Lebron’s",
    "abrev": "Ll",
-   "pontos": 276.5,
+   "pontos": 274.5,
    "jogos": 6,
    "jogadores": [
     {
@@ -437,13 +437,13 @@
       5,
       11
      ],
-     "pontos": 28.5,
+     "pontos": 26.5,
      "jogou": true,
      "tinha_jogo": true,
      "linha": {
       "min": 35,
       "pts": 0,
-      "res": 10,
+      "res": 9,
       "ast": 5,
       "rb": 2,
       "dl": 1,
@@ -800,7 +800,7 @@
    "id": 4,
    "nome": "Mike's FAKE Team",
    "abrev": "FAKE",
-   "pontos": 43.5,
+   "pontos": 47.5,
    "jogos": 3,
    "jogadores": [
     {
@@ -878,7 +878,7 @@
       4,
       11
      ],
-     "pontos": 22.0,
+     "pontos": 26.0,
      "jogou": true,
      "tinha_jogo": true,
      "linha": {
@@ -886,7 +886,7 @@
       "pts": 7,
       "res": 6,
       "ast": 3,
-      "rb": 1,
+      "rb": 2,
       "dl": 0,
       "per": 1
      }
