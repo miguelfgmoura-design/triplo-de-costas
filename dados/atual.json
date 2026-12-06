@@ -1,11 +1,11 @@
 {
- "atualizado_em": "2026-12-05T09:13:41+00:00",
+ "atualizado_em": "2026-12-06T09:28:56+00:00",
  "liga": {
   "nome": "Triplo de Costas",
-  "periodo_atual": 47,
+  "periodo_atual": 48,
   "periodo_final": 174,
   "primeiro_dia": "2026-10-20",
-  "ultimo_fechado": "2026-12-04"
+  "ultimo_fechado": "2026-12-05"
  },
  "lugares": {
   "contagem": {
@@ -36,14 +36,14 @@
    "id": 1,
    "nome": "Portela Lakers",
    "abrev": "PTL",
-   "pontos_oficiais": 12536.5,
+   "pontos_oficiais": 12686.0,
    "fantasma": false,
    "aquisicoes": 21,
    "jogos_por_lugar": {
     "0": 37,
     "1": 26,
-    "2": 33,
-    "3": 34,
+    "2": 34,
+    "3": 35,
     "4": 34,
     "5": 20,
     "6": 22,
@@ -54,7 +54,7 @@
      "id": 3112335,
      "nome": "Nikola Jokic",
      "nba": "DEN",
-     "lugar": 4,
+     "lugar": 11,
      "posicoes": [
       4,
       11
@@ -66,9 +66,9 @@
        "jogos": 65
       },
       "u30": {
-       "total": 1033.5,
-       "media": 73.82,
-       "jogos": 14
+       "total": 926.0,
+       "media": 71.23,
+       "jogos": 13
       },
       "u15": {
        "total": 497.0,
@@ -76,9 +76,9 @@
        "jogos": 7
       },
       "u7": {
-       "total": 269.0,
-       "media": 67.25,
-       "jogos": 4
+       "total": 200.5,
+       "media": 66.83,
+       "jogos": 3
       },
       "epoca": {
        "total": 1437.5,
@@ -99,7 +99,7 @@
      "id": 4433134,
      "nome": "Scottie Barnes",
      "nba": "TOR",
-     "lugar": 1,
+     "lugar": 5,
      "posicoes": [
       1,
       2,
@@ -114,9 +114,9 @@
        "jogos": 80
       },
       "u30": {
-       "total": 525.5,
-       "media": 65.69,
-       "jogos": 8
+       "total": 486.0,
+       "media": 69.43,
+       "jogos": 7
       },
       "u15": {
        "total": 377.0,
@@ -124,9 +124,9 @@
        "jogos": 5
       },
       "u7": {
-       "total": 232.5,
-       "media": 77.5,
-       "jogos": 3
+       "total": 168.0,
+       "media": 84.0,
+       "jogos": 2
       },
       "epoca": {
        "total": 900.5,
@@ -139,7 +139,7 @@
        "jogos": 72
       }
      },
-     "estado": "DAY_TO_DAY",
+     "estado": "ACTIVE",
      "regresso": null,
      "fora_epoca": false
     },
@@ -147,7 +147,7 @@
      "id": 4065648,
      "nome": "Jayson Tatum",
      "nba": "BOS",
-     "lugar": 2,
+     "lugar": 11,
      "posicoes": [
       2,
       3,
@@ -161,24 +161,24 @@
        "jogos": 16
       },
       "u30": {
-       "total": 644.0,
-       "media": 49.54,
-       "jogos": 13
+       "total": 709.0,
+       "media": 50.64,
+       "jogos": 14
       },
       "u15": {
-       "total": 296.5,
-       "media": 49.42,
-       "jogos": 6
+       "total": 361.5,
+       "media": 51.64,
+       "jogos": 7
       },
       "u7": {
-       "total": 171.0,
-       "media": 42.75,
+       "total": 191.5,
+       "media": 47.88,
        "jogos": 4
       },
       "epoca": {
-       "total": 978.5,
-       "media": 48.92,
-       "jogos": 20
+       "total": 1043.5,
+       "media": 49.69,
+       "jogos": 21
       },
       "proj": {
        "total": 3563.0,
@@ -207,9 +207,9 @@
        "jogos": 64
       },
       "u30": {
-       "total": 775.0,
-       "media": 59.62,
-       "jogos": 13
+       "total": 707.5,
+       "media": 58.96,
+       "jogos": 12
       },
       "u15": {
        "total": 350.5,
@@ -217,9 +217,9 @@
        "jogos": 6
       },
       "u7": {
-       "total": 273.5,
-       "media": 68.38,
-       "jogos": 4
+       "total": 217.0,
+       "media": 72.33,
+       "jogos": 3
       },
       "epoca": {
        "total": 1284.5,
@@ -240,7 +240,7 @@
      "id": 4066261,
      "nome": "Bam Adebayo",
      "nba": "MIA",
-     "lugar": 12,
+     "lugar": 11,
      "posicoes": [
       3,
       4,
@@ -254,9 +254,9 @@
        "jogos": 73
       },
       "u30": {
-       "total": 743.5,
-       "media": 53.11,
-       "jogos": 14
+       "total": 661.5,
+       "media": 50.88,
+       "jogos": 13
       },
       "u15": {
        "total": 335.5,
@@ -264,9 +264,9 @@
        "jogos": 6
       },
       "u7": {
-       "total": 182.5,
-       "media": 45.62,
-       "jogos": 4
+       "total": 127.5,
+       "media": 42.5,
+       "jogos": 3
       },
       "epoca": {
        "total": 1043.5,
@@ -287,7 +287,7 @@
      "id": 3136193,
      "nome": "Devin Booker",
      "nba": "PHX",
-     "lugar": 12,
+     "lugar": 1,
      "posicoes": [
       0,
       1,
@@ -301,9 +301,9 @@
        "jogos": 64
       },
       "u30": {
-       "total": 686.5,
-       "media": 42.91,
-       "jogos": 16
+       "total": 653.5,
+       "media": 43.57,
+       "jogos": 15
       },
       "u15": {
        "total": 267.5,
@@ -311,9 +311,9 @@
        "jogos": 7
       },
       "u7": {
-       "total": 164.0,
-       "media": 41.0,
-       "jogos": 4
+       "total": 114.5,
+       "media": 38.17,
+       "jogos": 3
       },
       "epoca": {
        "total": 890.0,
@@ -334,7 +334,7 @@
      "id": 4433136,
      "nome": "Walker Kessler",
      "nba": "LAL",
-     "lugar": 11,
+     "lugar": 4,
      "posicoes": [
       4,
       11
@@ -346,9 +346,9 @@
        "jogos": 5
       },
       "u30": {
-       "total": 638.5,
-       "media": 49.12,
-       "jogos": 13
+       "total": 579.5,
+       "media": 48.29,
+       "jogos": 12
       },
       "u15": {
        "total": 280.5,
@@ -356,9 +356,9 @@
        "jogos": 6
       },
       "u7": {
-       "total": 186.5,
-       "media": 46.62,
-       "jogos": 4
+       "total": 136.5,
+       "media": 45.5,
+       "jogos": 3
       },
       "epoca": {
        "total": 1052.0,
@@ -393,9 +393,9 @@
        "jogos": 51
       },
       "u30": {
-       "total": 312.5,
-       "media": 39.06,
-       "jogos": 8
+       "total": 274.5,
+       "media": 39.21,
+       "jogos": 7
       },
       "u15": {
        "total": 114.0,
@@ -403,9 +403,9 @@
        "jogos": 4
       },
       "u7": {
-       "total": 114.0,
-       "media": 28.5,
-       "jogos": 4
+       "total": 86.5,
+       "media": 28.83,
+       "jogos": 3
       },
       "epoca": {
        "total": 637.5,
@@ -426,7 +426,7 @@
      "id": 6583,
      "nome": "Anthony Davis",
      "nba": "WSH",
-     "lugar": 11,
+     "lugar": 3,
      "posicoes": [
       3,
       4,
@@ -440,9 +440,9 @@
        "jogos": 20
       },
       "u30": {
-       "total": 773.0,
-       "media": 64.42,
-       "jogos": 12
+       "total": 696.0,
+       "media": 63.27,
+       "jogos": 11
       },
       "u15": {
        "total": 327.5,
@@ -487,24 +487,24 @@
        "jogos": 37
       },
       "u30": {
-       "total": 436.5,
-       "media": 36.38,
+       "total": 421.0,
+       "media": 35.08,
        "jogos": 12
       },
       "u15": {
-       "total": 166.0,
-       "media": 33.2,
-       "jogos": 5
+       "total": 196.0,
+       "media": 32.67,
+       "jogos": 6
       },
       "u7": {
-       "total": 57.0,
-       "media": 19.0,
+       "total": 81.0,
+       "media": 27.0,
        "jogos": 3
       },
       "epoca": {
-       "total": 711.5,
-       "media": 39.53,
-       "jogos": 18
+       "total": 741.5,
+       "media": 39.03,
+       "jogos": 19
       },
       "proj": {
        "total": 2256.0,
@@ -520,7 +520,7 @@
      "id": 4566434,
      "nome": "Franz Wagner",
      "nba": "ORL",
-     "lugar": 11,
+     "lugar": 2,
      "posicoes": [
       2,
       3,
@@ -567,7 +567,7 @@
      "id": 4278053,
      "nome": "Davion Mitchell",
      "nba": "MIA",
-     "lugar": 5,
+     "lugar": 12,
      "posicoes": [
       0,
       5,
@@ -580,9 +580,9 @@
        "jogos": 70
       },
       "u30": {
-       "total": 678.5,
-       "media": 48.46,
-       "jogos": 14
+       "total": 625.5,
+       "media": 48.12,
+       "jogos": 13
       },
       "u15": {
        "total": 255.0,
@@ -590,9 +590,9 @@
        "jogos": 6
       },
       "u7": {
-       "total": 182.5,
-       "media": 45.62,
-       "jogos": 4
+       "total": 150.5,
+       "media": 50.17,
+       "jogos": 3
       },
       "epoca": {
        "total": 974.0,
@@ -613,7 +613,7 @@
      "id": 3155942,
      "nome": "Domantas Sabonis",
      "nba": "SAC",
-     "lugar": 12,
+     "lugar": 6,
      "posicoes": [
       3,
       4,
@@ -627,9 +627,9 @@
        "jogos": 19
       },
       "u30": {
-       "total": 570.0,
-       "media": 43.85,
-       "jogos": 13
+       "total": 522.5,
+       "media": 43.54,
+       "jogos": 12
       },
       "u15": {
        "total": 336.0,
@@ -660,7 +660,7 @@
      "id": 4684742,
      "nome": "Ausar Thompson",
      "nba": "DET",
-     "lugar": 3,
+     "lugar": 12,
      "posicoes": [
       2,
       3,
@@ -674,24 +674,24 @@
        "jogos": 73
       },
       "u30": {
-       "total": 662.5,
-       "media": 47.32,
+       "total": 704.0,
+       "media": 50.29,
        "jogos": 14
       },
       "u15": {
-       "total": 318.5,
-       "media": 45.5,
-       "jogos": 7
+       "total": 403.0,
+       "media": 50.38,
+       "jogos": 8
       },
       "u7": {
-       "total": 159.0,
-       "media": 39.75,
+       "total": 208.0,
+       "media": 52.0,
        "jogos": 4
       },
       "epoca": {
-       "total": 860.5,
-       "media": 43.02,
-       "jogos": 20
+       "total": 945.0,
+       "media": 45.0,
+       "jogos": 21
       },
       "proj": {
        "total": 2434.0,
@@ -709,7 +709,7 @@
    "id": 2,
    "nome": "Lisbon Lebron’s",
    "abrev": "Ll",
-   "pontos_oficiais": 12396.0,
+   "pontos_oficiais": 12482.0,
    "fantasma": false,
    "aquisicoes": 23,
    "jogos_por_lugar": {
@@ -717,9 +717,9 @@
     "1": 31,
     "2": 29,
     "3": 29,
-    "4": 29,
+    "4": 30,
     "5": 29,
-    "6": 27,
+    "6": 28,
     "11": 51
    },
    "plantel": [
@@ -740,9 +740,9 @@
        "jogos": 68
       },
       "u30": {
-       "total": 810.5,
-       "media": 57.89,
-       "jogos": 14
+       "total": 749.5,
+       "media": 57.65,
+       "jogos": 13
       },
       "u15": {
        "total": 364.5,
@@ -787,9 +787,9 @@
        "jogos": 36
       },
       "u30": {
-       "total": 917.5,
-       "media": 70.58,
-       "jogos": 13
+       "total": 841.5,
+       "media": 70.12,
+       "jogos": 12
       },
       "u15": {
        "total": 334.5,
@@ -797,9 +797,9 @@
        "jogos": 5
       },
       "u7": {
-       "total": 264.0,
-       "media": 66.0,
-       "jogos": 4
+       "total": 206.0,
+       "media": 68.67,
+       "jogos": 3
       },
       "epoca": {
        "total": 1410.5,
@@ -833,9 +833,9 @@
        "jogos": 64
       },
       "u30": {
-       "total": 431.5,
-       "media": 53.94,
-       "jogos": 8
+       "total": 370.5,
+       "media": 52.93,
+       "jogos": 7
       },
       "u15": {
        "total": 75.5,
@@ -880,24 +880,24 @@
        "jogos": 66
       },
       "u30": {
-       "total": 701.0,
-       "media": 50.07,
+       "total": 697.5,
+       "media": 49.82,
        "jogos": 14
       },
       "u15": {
-       "total": 351.0,
-       "media": 50.14,
-       "jogos": 7
+       "total": 398.0,
+       "media": 49.75,
+       "jogos": 8
       },
       "u7": {
-       "total": 163.0,
-       "media": 40.75,
+       "total": 165.5,
+       "media": 41.38,
        "jogos": 4
       },
       "epoca": {
-       "total": 970.0,
-       "media": 48.5,
-       "jogos": 20
+       "total": 1017.0,
+       "media": 48.43,
+       "jogos": 21
       },
       "proj": {
        "total": 3152.0,
@@ -925,9 +925,9 @@
        "jogos": 72
       },
       "u30": {
-       "total": 834.0,
-       "media": 59.57,
-       "jogos": 14
+       "total": 769.5,
+       "media": 59.19,
+       "jogos": 13
       },
       "u15": {
        "total": 384.5,
@@ -971,9 +971,9 @@
        "jogos": 75
       },
       "u30": {
-       "total": 693.0,
-       "media": 53.31,
-       "jogos": 13
+       "total": 661.0,
+       "media": 55.08,
+       "jogos": 12
       },
       "u15": {
        "total": 320.0,
@@ -981,9 +981,9 @@
        "jogos": 6
       },
       "u7": {
-       "total": 167.5,
-       "media": 55.83,
-       "jogos": 3
+       "total": 101.0,
+       "media": 50.5,
+       "jogos": 2
       },
       "epoca": {
        "total": 1017.5,
@@ -1018,9 +1018,9 @@
        "jogos": 62
       },
       "u30": {
-       "total": 648.5,
-       "media": 49.88,
-       "jogos": 13
+       "total": 606.5,
+       "media": 50.54,
+       "jogos": 12
       },
       "u15": {
        "total": 299.5,
@@ -1028,9 +1028,9 @@
        "jogos": 5
       },
       "u7": {
-       "total": 210.0,
-       "media": 70.0,
-       "jogos": 3
+       "total": 149.5,
+       "media": 74.75,
+       "jogos": 2
       },
       "epoca": {
        "total": 1006.5,
@@ -1066,9 +1066,9 @@
        "jogos": 71
       },
       "u30": {
-       "total": 380.5,
-       "media": 42.28,
-       "jogos": 9
+       "total": 319.0,
+       "media": 39.88,
+       "jogos": 8
       },
       "u15": {
        "total": 50.5,
@@ -1113,9 +1113,9 @@
        "jogos": 76
       },
       "u30": {
-       "total": 684.0,
-       "media": 48.86,
-       "jogos": 14
+       "total": 646.5,
+       "media": 49.73,
+       "jogos": 13
       },
       "u15": {
        "total": 342.5,
@@ -1123,9 +1123,9 @@
        "jogos": 7
       },
       "u7": {
-       "total": 223.0,
-       "media": 44.6,
-       "jogos": 5
+       "total": 184.0,
+       "media": 46.0,
+       "jogos": 4
       },
       "epoca": {
        "total": 994.5,
@@ -1159,9 +1159,9 @@
        "jogos": 62
       },
       "u30": {
-       "total": 623.5,
-       "media": 44.54,
-       "jogos": 14
+       "total": 574.0,
+       "media": 44.15,
+       "jogos": 13
       },
       "u15": {
        "total": 278.0,
@@ -1169,9 +1169,9 @@
        "jogos": 7
       },
       "u7": {
-       "total": 162.0,
-       "media": 40.5,
-       "jogos": 4
+       "total": 153.5,
+       "media": 51.17,
+       "jogos": 3
       },
       "epoca": {
        "total": 904.5,
@@ -1253,19 +1253,19 @@
        "jogos": 68
       },
       "u30": {
-       "total": 723.0,
-       "media": 45.19,
-       "jogos": 16
+       "total": 694.5,
+       "media": 46.3,
+       "jogos": 15
       },
       "u15": {
-       "total": 430.0,
-       "media": 53.75,
-       "jogos": 8
+       "total": 363.5,
+       "media": 51.93,
+       "jogos": 7
       },
       "u7": {
-       "total": 220.5,
-       "media": 55.12,
-       "jogos": 4
+       "total": 159.0,
+       "media": 53.0,
+       "jogos": 3
       },
       "epoca": {
        "total": 951.5,
@@ -1300,9 +1300,9 @@
        "jogos": 60
       },
       "u30": {
-       "total": 584.0,
-       "media": 48.67,
-       "jogos": 12
+       "total": 532.0,
+       "media": 48.36,
+       "jogos": 11
       },
       "u15": {
        "total": 363.5,
@@ -1310,9 +1310,9 @@
        "jogos": 6
       },
       "u7": {
-       "total": 165.0,
-       "media": 55.0,
-       "jogos": 3
+       "total": 113.5,
+       "media": 56.75,
+       "jogos": 2
       },
       "epoca": {
        "total": 856.5,
@@ -1345,24 +1345,24 @@
        "jogos": 77
       },
       "u30": {
-       "total": 755.0,
-       "media": 47.19,
+       "total": 726.5,
+       "media": 45.41,
        "jogos": 16
       },
       "u15": {
-       "total": 396.5,
-       "media": 49.56,
+       "total": 406.0,
+       "media": 50.75,
        "jogos": 8
       },
       "u7": {
-       "total": 201.5,
-       "media": 50.38,
+       "total": 200.5,
+       "media": 50.12,
        "jogos": 4
       },
       "epoca": {
-       "total": 990.0,
-       "media": 45.0,
-       "jogos": 22
+       "total": 1029.0,
+       "media": 44.74,
+       "jogos": 23
       },
       "proj": {
        "total": 2652.0,
@@ -1380,15 +1380,15 @@
    "id": 3,
    "nome": "Queta's magic",
    "abrev": "QM",
-   "pontos_oficiais": 12749.0,
+   "pontos_oficiais": 12826.5,
    "fantasma": false,
    "aquisicoes": 8,
    "jogos_por_lugar": {
-    "0": 39,
+    "0": 40,
     "1": 33,
     "2": 31,
     "3": 31,
-    "4": 34,
+    "4": 35,
     "5": 26,
     "6": 21,
     "11": 56
@@ -1398,7 +1398,7 @@
      "id": 4431678,
      "nome": "Tyrese Maxey",
      "nba": "PHI",
-     "lugar": 5,
+     "lugar": 12,
      "posicoes": [
       0,
       1,
@@ -1412,9 +1412,9 @@
        "jogos": 70
       },
       "u30": {
-       "total": 615.0,
-       "media": 41.0,
-       "jogos": 15
+       "total": 585.5,
+       "media": 41.82,
+       "jogos": 14
       },
       "u15": {
        "total": 303.5,
@@ -1422,9 +1422,9 @@
        "jogos": 8
       },
       "u7": {
-       "total": 190.0,
-       "media": 38.0,
-       "jogos": 5
+       "total": 178.0,
+       "media": 44.5,
+       "jogos": 4
       },
       "epoca": {
        "total": 1067.5,
@@ -1445,7 +1445,7 @@
      "id": 3908809,
      "nome": "Donovan Mitchell",
      "nba": "CLE",
-     "lugar": 1,
+     "lugar": 0,
      "posicoes": [
       0,
       1,
@@ -1459,9 +1459,9 @@
        "jogos": 70
       },
       "u30": {
-       "total": 696.5,
-       "media": 49.75,
-       "jogos": 14
+       "total": 644.0,
+       "media": 49.54,
+       "jogos": 13
       },
       "u15": {
        "total": 291.5,
@@ -1492,7 +1492,7 @@
      "id": 5041939,
      "nome": "Cooper Flagg",
      "nba": "DAL",
-     "lugar": 2,
+     "lugar": 6,
      "posicoes": [
       2,
       3,
@@ -1506,9 +1506,9 @@
        "jogos": 70
       },
       "u30": {
-       "total": 892.5,
-       "media": 59.5,
-       "jogos": 15
+       "total": 850.0,
+       "media": 60.71,
+       "jogos": 14
       },
       "u15": {
        "total": 441.5,
@@ -1516,9 +1516,9 @@
        "jogos": 7
       },
       "u7": {
-       "total": 303.5,
-       "media": 75.88,
-       "jogos": 4
+       "total": 202.0,
+       "media": 67.33,
+       "jogos": 3
       },
       "epoca": {
        "total": 1228.5,
@@ -1539,7 +1539,7 @@
      "id": 4701230,
      "nome": "Jalen Johnson",
      "nba": "ATL",
-     "lugar": 3,
+     "lugar": 11,
      "posicoes": [
       3,
       6,
@@ -1562,9 +1562,9 @@
        "jogos": 7
       },
       "u7": {
-       "total": 280.0,
-       "media": 56.0,
-       "jogos": 5
+       "total": 218.5,
+       "media": 54.62,
+       "jogos": 4
       },
       "epoca": {
        "total": 954.5,
@@ -1597,19 +1597,19 @@
        "jogos": 64
       },
       "u30": {
-       "total": 1315.5,
-       "media": 87.7,
-       "jogos": 15
+       "total": 1173.5,
+       "media": 83.82,
+       "jogos": 14
       },
       "u15": {
-       "total": 640.5,
-       "media": 91.5,
-       "jogos": 7
+       "total": 572.0,
+       "media": 95.33,
+       "jogos": 6
       },
       "u7": {
-       "total": 342.0,
-       "media": 85.5,
-       "jogos": 4
+       "total": 265.5,
+       "media": 88.5,
+       "jogos": 3
       },
       "epoca": {
        "total": 1800.0,
@@ -1630,7 +1630,7 @@
      "id": 3934672,
      "nome": "Jalen Brunson",
      "nba": "NY",
-     "lugar": 11,
+     "lugar": 5,
      "posicoes": [
       0,
       5,
@@ -1643,19 +1643,19 @@
        "jogos": 74
       },
       "u30": {
-       "total": 690.5,
-       "media": 46.03,
-       "jogos": 15
+       "total": 634.5,
+       "media": 45.32,
+       "jogos": 14
       },
       "u15": {
-       "total": 314.0,
-       "media": 39.25,
-       "jogos": 8
+       "total": 262.5,
+       "media": 37.5,
+       "jogos": 7
       },
       "u7": {
-       "total": 154.5,
-       "media": 38.62,
-       "jogos": 4
+       "total": 109.5,
+       "media": 36.5,
+       "jogos": 3
       },
       "epoca": {
        "total": 960.0,
@@ -1676,7 +1676,7 @@
      "id": 4397424,
      "nome": "Neemias Queta",
      "nba": "BOS",
-     "lugar": 4,
+     "lugar": 12,
      "posicoes": [
       4,
       11
@@ -1688,24 +1688,24 @@
        "jogos": 76
       },
       "u30": {
-       "total": 468.0,
-       "media": 33.43,
+       "total": 448.5,
+       "media": 32.04,
        "jogos": 14
       },
       "u15": {
-       "total": 226.0,
-       "media": 32.29,
-       "jogos": 7
+       "total": 247.0,
+       "media": 30.88,
+       "jogos": 8
       },
       "u7": {
-       "total": 111.5,
-       "media": 27.88,
+       "total": 86.0,
+       "media": 21.5,
        "jogos": 4
       },
       "epoca": {
-       "total": 652.5,
-       "media": 31.07,
-       "jogos": 21
+       "total": 673.5,
+       "media": 30.61,
+       "jogos": 22
       },
       "proj": {
        "total": 2239.0,
@@ -1721,7 +1721,7 @@
      "id": 3078576,
      "nome": "Derrick White",
      "nba": "BOS",
-     "lugar": 0,
+     "lugar": 12,
      "posicoes": [
       0,
       1,
@@ -1735,24 +1735,24 @@
        "jogos": 77
       },
       "u30": {
-       "total": 445.5,
-       "media": 31.82,
+       "total": 454.0,
+       "media": 32.43,
        "jogos": 14
       },
       "u15": {
-       "total": 174.0,
-       "media": 29.0,
-       "jogos": 6
+       "total": 230.5,
+       "media": 32.93,
+       "jogos": 7
       },
       "u7": {
-       "total": 133.5,
-       "media": 33.38,
+       "total": 164.5,
+       "media": 41.12,
        "jogos": 4
       },
       "epoca": {
-       "total": 637.5,
-       "media": 30.36,
-       "jogos": 21
+       "total": 694.0,
+       "media": 31.55,
+       "jogos": 22
       },
       "proj": {
        "total": 2853.0,
@@ -1768,7 +1768,7 @@
      "id": 3136195,
      "nome": "Karl-Anthony Towns",
      "nba": "NY",
-     "lugar": 11,
+     "lugar": 4,
      "posicoes": [
       4,
       11
@@ -1780,19 +1780,19 @@
        "jogos": 75
       },
       "u30": {
-       "total": 801.5,
-       "media": 61.65,
-       "jogos": 13
+       "total": 751.0,
+       "media": 62.58,
+       "jogos": 12
       },
       "u15": {
-       "total": 363.5,
-       "media": 60.58,
-       "jogos": 6
+       "total": 309.0,
+       "media": 61.8,
+       "jogos": 5
       },
       "u7": {
-       "total": 160.0,
-       "media": 53.33,
-       "jogos": 3
+       "total": 116.5,
+       "media": 58.25,
+       "jogos": 2
       },
       "epoca": {
        "total": 1158.5,
@@ -1805,7 +1805,7 @@
        "jogos": 70
       }
      },
-     "estado": "DAY_TO_DAY",
+     "estado": "ACTIVE",
      "regresso": null,
      "fora_epoca": false
     },
@@ -1813,7 +1813,7 @@
      "id": 5142620,
      "nome": "Darius Acuff Jr.",
      "nba": "SAC",
-     "lugar": 12,
+     "lugar": 11,
      "posicoes": [
       0,
       5,
@@ -1821,9 +1821,9 @@
      ],
      "medias": {
       "u30": {
-       "total": 588.5,
-       "media": 42.04,
-       "jogos": 14
+       "total": 541.5,
+       "media": 41.65,
+       "jogos": 13
       },
       "u15": {
        "total": 266.0,
@@ -1854,7 +1854,7 @@
      "id": 4684740,
      "nome": "Amen Thompson",
      "nba": "HOU",
-     "lugar": 12,
+     "lugar": 1,
      "posicoes": [
       1,
       2,
@@ -1869,9 +1869,9 @@
        "jogos": 79
       },
       "u30": {
-       "total": 574.0,
-       "media": 44.15,
-       "jogos": 13
+       "total": 559.0,
+       "media": 46.58,
+       "jogos": 12
       },
       "u15": {
        "total": 275.0,
@@ -1902,7 +1902,7 @@
      "id": 4431671,
      "nome": "Jaden McDaniels",
      "nba": "MIN",
-     "lugar": 6,
+     "lugar": 2,
      "posicoes": [
       2,
       3,
@@ -1916,19 +1916,19 @@
        "jogos": 73
       },
       "u30": {
-       "total": 703.0,
-       "media": 46.87,
-       "jogos": 15
+       "total": 668.0,
+       "media": 47.71,
+       "jogos": 14
       },
       "u15": {
-       "total": 389.5,
-       "media": 48.69,
-       "jogos": 8
+       "total": 345.5,
+       "media": 49.36,
+       "jogos": 7
       },
       "u7": {
-       "total": 118.0,
-       "media": 29.5,
-       "jogos": 4
+       "total": 91.0,
+       "media": 30.33,
+       "jogos": 3
       },
       "epoca": {
        "total": 1013.0,
@@ -1949,7 +1949,7 @@
      "id": 3202,
      "nome": "Kevin Durant",
      "nba": "HOU",
-     "lugar": 12,
+     "lugar": 3,
      "posicoes": [
       2,
       3,
@@ -1963,9 +1963,9 @@
        "jogos": 78
       },
       "u30": {
-       "total": 563.0,
-       "media": 40.21,
-       "jogos": 14
+       "total": 528.5,
+       "media": 40.65,
+       "jogos": 13
       },
       "u15": {
        "total": 247.5,
@@ -2075,9 +2075,9 @@
        "jogos": 2
       },
       "u30": {
-       "total": 191.5,
-       "media": 13.68,
-       "jogos": 14
+       "total": 186.0,
+       "media": 14.31,
+       "jogos": 13
       },
       "u15": {
        "total": 130.0,
@@ -2218,14 +2218,14 @@
        "jogos": 13
       },
       "u15": {
-       "total": 234.0,
-       "media": 39.0,
-       "jogos": 6
+       "total": 179.5,
+       "media": 35.9,
+       "jogos": 5
       },
       "u7": {
-       "total": 100.5,
-       "media": 33.5,
-       "jogos": 3
+       "total": 76.5,
+       "media": 38.25,
+       "jogos": 2
       },
       "epoca": {
        "total": 522.5,
@@ -2307,9 +2307,9 @@
        "jogos": 29
       },
       "u30": {
-       "total": 88.0,
-       "media": 9.78,
-       "jogos": 9
+       "total": 82.5,
+       "media": 10.31,
+       "jogos": 8
       },
       "u15": {
        "total": 68.0,
@@ -2317,9 +2317,9 @@
        "jogos": 6
       },
       "u7": {
-       "total": 23.5,
-       "media": 7.83,
-       "jogos": 3
+       "total": 12.0,
+       "media": 6.0,
+       "jogos": 2
       },
       "epoca": {
        "total": 90.0,
@@ -2398,14 +2398,14 @@
        "jogos": 43
       },
       "u30": {
-       "total": 50.0,
-       "media": 6.25,
-       "jogos": 8
+       "total": 51.0,
+       "media": 7.29,
+       "jogos": 7
       },
       "u15": {
-       "total": 14.0,
-       "media": 4.67,
-       "jogos": 3
+       "total": 13.0,
+       "media": 6.5,
+       "jogos": 2
       },
       "u7": {
        "total": 6.0,
@@ -2627,19 +2627,19 @@
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 541.5,
-     "media": 33.84,
-     "jogos": 16
+     "total": 534.5,
+     "media": 35.63,
+     "jogos": 15
     },
     "u15": {
-     "total": 388.0,
-     "media": 48.5,
-     "jogos": 8
+     "total": 370.0,
+     "media": 52.86,
+     "jogos": 7
     },
     "u7": {
-     "total": 254.5,
-     "media": 63.62,
-     "jogos": 4
+     "total": 229.5,
+     "media": 76.5,
+     "jogos": 3
     },
     "epoca": {
      "total": 744.0,
@@ -2649,131 +2649,6 @@
     "proj": {
      "total": 2662.0,
      "media": 36.97,
-     "jogos": 72
-    }
-   },
-   "estado": "ACTIVE",
-   "regresso": null,
-   "fora_epoca": false
-  },
-  {
-   "id": 5124612,
-   "nome": "VJ Edgecombe",
-   "nba": "PHI",
-   "posicoes": [
-    1,
-    5,
-    11
-   ],
-   "situacao": "FREEAGENT",
-   "medias": {
-    "u30": {
-     "total": 643.0,
-     "media": 40.19,
-     "jogos": 16
-    },
-    "u15": {
-     "total": 323.5,
-     "media": 40.44,
-     "jogos": 8
-    },
-    "u7": {
-     "total": 201.0,
-     "media": 40.2,
-     "jogos": 5
-    },
-    "epoca": {
-     "total": 877.0,
-     "media": 38.13,
-     "jogos": 23
-    },
-    "proj": {
-     "total": 2614.0,
-     "media": 36.31,
-     "jogos": 72
-    }
-   },
-   "estado": "ACTIVE",
-   "regresso": null,
-   "fora_epoca": false
-  },
-  {
-   "id": 4395724,
-   "nome": "Immanuel Quickley",
-   "nba": "TOR",
-   "posicoes": [
-    0,
-    1,
-    5,
-    11
-   ],
-   "situacao": "FREEAGENT",
-   "medias": {
-    "u30": {
-     "total": 454.0,
-     "media": 41.27,
-     "jogos": 11
-    },
-    "u15": {
-     "total": 245.0,
-     "media": 49.0,
-     "jogos": 5
-    },
-    "u7": {
-     "total": 186.5,
-     "media": 62.17,
-     "jogos": 3
-    },
-    "epoca": {
-     "total": 702.5,
-     "media": 39.03,
-     "jogos": 18
-    },
-    "proj": {
-     "total": 2370.0,
-     "media": 36.46,
-     "jogos": 65
-    }
-   },
-   "estado": "DAY_TO_DAY",
-   "regresso": null,
-   "fora_epoca": false
-  },
-  {
-   "id": 5037871,
-   "nome": "Dylan Harper",
-   "nba": "SA",
-   "posicoes": [
-    0,
-    1,
-    5,
-    11
-   ],
-   "situacao": "FREEAGENT",
-   "medias": {
-    "u30": {
-     "total": 505.5,
-     "media": 42.12,
-     "jogos": 12
-    },
-    "u15": {
-     "total": 182.0,
-     "media": 45.5,
-     "jogos": 4
-    },
-    "u7": {
-     "total": 182.0,
-     "media": 45.5,
-     "jogos": 4
-    },
-    "epoca": {
-     "total": 795.5,
-     "media": 41.87,
-     "jogos": 19
-    },
-    "proj": {
-     "total": 2610.0,
-     "media": 36.25,
      "jogos": 72
     }
    },
@@ -2793,152 +2668,28 @@
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 279.0,
-     "media": 34.88,
-     "jogos": 8
+     "total": 318.0,
+     "media": 35.33,
+     "jogos": 9
     },
     "u15": {
-     "total": 255.0,
-     "media": 36.43,
-     "jogos": 7
+     "total": 294.0,
+     "media": 36.75,
+     "jogos": 8
     },
     "u7": {
-     "total": 181.0,
-     "media": 45.25,
+     "total": 182.0,
+     "media": 45.5,
      "jogos": 4
     },
     "epoca": {
-     "total": 311.5,
-     "media": 28.32,
-     "jogos": 11
+     "total": 350.5,
+     "media": 29.21,
+     "jogos": 12
     },
     "proj": {
      "total": 1443.0,
      "media": 20.04,
-     "jogos": 72
-    }
-   },
-   "estado": "ACTIVE",
-   "regresso": null,
-   "fora_epoca": false
-  },
-  {
-   "id": 4432194,
-   "nome": "Day'Ron Sharpe",
-   "nba": "BKN",
-   "posicoes": [
-    4,
-    11
-   ],
-   "situacao": "FREEAGENT",
-   "medias": {
-    "u30": {
-     "total": 641.5,
-     "media": 45.82,
-     "jogos": 14
-    },
-    "u15": {
-     "total": 336.0,
-     "media": 48.0,
-     "jogos": 7
-    },
-    "u7": {
-     "total": 173.0,
-     "media": 43.25,
-     "jogos": 4
-    },
-    "epoca": {
-     "total": 806.5,
-     "media": 38.4,
-     "jogos": 21
-    },
-    "proj": {
-     "total": 2095.0,
-     "media": 30.36,
-     "jogos": 69
-    }
-   },
-   "estado": "ACTIVE",
-   "regresso": null,
-   "fora_epoca": false
-  },
-  {
-   "id": 4433627,
-   "nome": "Keyonte George",
-   "nba": "UTAH",
-   "posicoes": [
-    0,
-    1,
-    5,
-    11
-   ],
-   "situacao": "FREEAGENT",
-   "medias": {
-    "u30": {
-     "total": 607.0,
-     "media": 40.47,
-     "jogos": 15
-    },
-    "u15": {
-     "total": 234.0,
-     "media": 33.43,
-     "jogos": 7
-    },
-    "u7": {
-     "total": 171.0,
-     "media": 42.75,
-     "jogos": 4
-    },
-    "epoca": {
-     "total": 827.5,
-     "media": 37.61,
-     "jogos": 22
-    },
-    "proj": {
-     "total": 2676.0,
-     "media": 39.35,
-     "jogos": 68
-    }
-   },
-   "estado": "ACTIVE",
-   "regresso": null,
-   "fora_epoca": false
-  },
-  {
-   "id": 4397002,
-   "nome": "Ayo Dosunmu",
-   "nba": "MIN",
-   "posicoes": [
-    0,
-    1,
-    5,
-    11
-   ],
-   "situacao": "WAIVERS",
-   "medias": {
-    "u30": {
-     "total": 576.0,
-     "media": 38.4,
-     "jogos": 15
-    },
-    "u15": {
-     "total": 291.0,
-     "media": 36.38,
-     "jogos": 8
-    },
-    "u7": {
-     "total": 170.0,
-     "media": 42.5,
-     "jogos": 4
-    },
-    "epoca": {
-     "total": 898.5,
-     "media": 39.07,
-     "jogos": 23
-    },
-    "proj": {
-     "total": 2426.0,
-     "media": 33.69,
      "jogos": 72
     }
    },
@@ -2958,8 +2709,8 @@
    "medias": {
     "u30": {
      "total": 468.0,
-     "media": 39.0,
-     "jogos": 12
+     "media": 42.55,
+     "jogos": 11
     },
     "u15": {
      "total": 260.0,
@@ -2982,6 +2733,171 @@
      "jogos": 71
     }
    },
+   "estado": "DAY_TO_DAY",
+   "regresso": null,
+   "fora_epoca": false
+  },
+  {
+   "id": 4395651,
+   "nome": "Coby White",
+   "nba": "CHA",
+   "posicoes": [
+    0,
+    1,
+    5,
+    11
+   ],
+   "situacao": "FREEAGENT",
+   "medias": {
+    "u30": {
+     "total": 348.0,
+     "media": 31.64,
+     "jogos": 11
+    },
+    "u15": {
+     "total": 250.5,
+     "media": 41.75,
+     "jogos": 6
+    },
+    "u7": {
+     "total": 162.5,
+     "media": 54.17,
+     "jogos": 3
+    },
+    "epoca": {
+     "total": 354.5,
+     "media": 27.27,
+     "jogos": 13
+    },
+    "proj": {
+     "total": 2514.0,
+     "media": 34.92,
+     "jogos": 72
+    }
+   },
+   "estado": "ACTIVE",
+   "regresso": null,
+   "fora_epoca": false
+  },
+  {
+   "id": 5124612,
+   "nome": "VJ Edgecombe",
+   "nba": "PHI",
+   "posicoes": [
+    1,
+    5,
+    11
+   ],
+   "situacao": "FREEAGENT",
+   "medias": {
+    "u30": {
+     "total": 619.5,
+     "media": 41.3,
+     "jogos": 15
+    },
+    "u15": {
+     "total": 323.5,
+     "media": 40.44,
+     "jogos": 8
+    },
+    "u7": {
+     "total": 162.0,
+     "media": 40.5,
+     "jogos": 4
+    },
+    "epoca": {
+     "total": 877.0,
+     "media": 38.13,
+     "jogos": 23
+    },
+    "proj": {
+     "total": 2614.0,
+     "media": 36.31,
+     "jogos": 72
+    }
+   },
+   "estado": "ACTIVE",
+   "regresso": null,
+   "fora_epoca": false
+  },
+  {
+   "id": 5037871,
+   "nome": "Dylan Harper",
+   "nba": "SA",
+   "posicoes": [
+    0,
+    1,
+    5,
+    11
+   ],
+   "situacao": "FREEAGENT",
+   "medias": {
+    "u30": {
+     "total": 471.0,
+     "media": 42.82,
+     "jogos": 11
+    },
+    "u15": {
+     "total": 182.0,
+     "media": 45.5,
+     "jogos": 4
+    },
+    "u7": {
+     "total": 157.5,
+     "media": 52.5,
+     "jogos": 3
+    },
+    "epoca": {
+     "total": 795.5,
+     "media": 41.87,
+     "jogos": 19
+    },
+    "proj": {
+     "total": 2610.0,
+     "media": 36.25,
+     "jogos": 72
+    }
+   },
+   "estado": "ACTIVE",
+   "regresso": null,
+   "fora_epoca": false
+  },
+  {
+   "id": 4432194,
+   "nome": "Day'Ron Sharpe",
+   "nba": "BKN",
+   "posicoes": [
+    4,
+    11
+   ],
+   "situacao": "FREEAGENT",
+   "medias": {
+    "u30": {
+     "total": 603.5,
+     "media": 46.42,
+     "jogos": 13
+    },
+    "u15": {
+     "total": 336.0,
+     "media": 48.0,
+     "jogos": 7
+    },
+    "u7": {
+     "total": 149.5,
+     "media": 49.83,
+     "jogos": 3
+    },
+    "epoca": {
+     "total": 806.5,
+     "media": 38.4,
+     "jogos": 21
+    },
+    "proj": {
+     "total": 2095.0,
+     "media": 30.36,
+     "jogos": 69
+    }
+   },
    "estado": "ACTIVE",
    "regresso": null,
    "fora_epoca": false
@@ -3000,19 +2916,19 @@
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 460.0,
-     "media": 30.67,
-     "jogos": 15
+     "total": 441.5,
+     "media": 31.54,
+     "jogos": 14
     },
     "u15": {
-     "total": 299.0,
-     "media": 33.22,
-     "jogos": 9
+     "total": 253.5,
+     "media": 31.69,
+     "jogos": 8
     },
     "u7": {
-     "total": 166.0,
-     "media": 33.2,
-     "jogos": 5
+     "total": 149.0,
+     "media": 37.25,
+     "jogos": 4
     },
     "epoca": {
      "total": 651.5,
@@ -3023,6 +2939,292 @@
      "total": 1970.0,
      "media": 28.55,
      "jogos": 69
+    }
+   },
+   "estado": "ACTIVE",
+   "regresso": null,
+   "fora_epoca": false
+  },
+  {
+   "id": 4278104,
+   "nome": "Michael Porter Jr.",
+   "nba": "BKN",
+   "posicoes": [
+    2,
+    3,
+    6,
+    11
+   ],
+   "situacao": "FREEAGENT",
+   "medias": {
+    "u30": {
+     "total": 395.5,
+     "media": 32.96,
+     "jogos": 12
+    },
+    "u15": {
+     "total": 245.0,
+     "media": 35.0,
+     "jogos": 7
+    },
+    "u7": {
+     "total": 142.0,
+     "media": 47.33,
+     "jogos": 3
+    },
+    "epoca": {
+     "total": 697.5,
+     "media": 34.88,
+     "jogos": 20
+    },
+    "proj": {
+     "total": 2873.0,
+     "media": 41.64,
+     "jogos": 69
+    }
+   },
+   "estado": "ACTIVE",
+   "regresso": null,
+   "fora_epoca": false
+  },
+  {
+   "id": 4277905,
+   "nome": "Trae Young",
+   "nba": "WSH",
+   "posicoes": [
+    0,
+    5,
+    11
+   ],
+   "situacao": "FREEAGENT",
+   "medias": {
+    "u30": {
+     "total": 517.5,
+     "media": 36.96,
+     "jogos": 14
+    },
+    "u15": {
+     "total": 268.0,
+     "media": 44.67,
+     "jogos": 6
+    },
+    "u7": {
+     "total": 141.5,
+     "media": 47.17,
+     "jogos": 3
+    },
+    "epoca": {
+     "total": 848.0,
+     "media": 38.55,
+     "jogos": 22
+    },
+    "proj": {
+     "total": 3295.0,
+     "media": 46.41,
+     "jogos": 71
+    }
+   },
+   "estado": "ACTIVE",
+   "regresso": null,
+   "fora_epoca": false
+  },
+  {
+   "id": 3934719,
+   "nome": "OG Anunoby",
+   "nba": "NY",
+   "posicoes": [
+    2,
+    3,
+    6,
+    11
+   ],
+   "situacao": "FREEAGENT",
+   "medias": {
+    "u30": {
+     "total": 352.0,
+     "media": 35.2,
+     "jogos": 10
+    },
+    "u15": {
+     "total": 138.5,
+     "media": 46.17,
+     "jogos": 3
+    },
+    "u7": {
+     "total": 138.5,
+     "media": 46.17,
+     "jogos": 3
+    },
+    "epoca": {
+     "total": 582.0,
+     "media": 32.33,
+     "jogos": 18
+    },
+    "proj": {
+     "total": 2397.0,
+     "media": 35.25,
+     "jogos": 68
+    }
+   },
+   "estado": "DAY_TO_DAY",
+   "regresso": null,
+   "fora_epoca": false
+  },
+  {
+   "id": 5279133,
+   "nome": "Joan Beringer",
+   "nba": "MIN",
+   "posicoes": [
+    4,
+    11
+   ],
+   "situacao": "FREEAGENT",
+   "medias": {
+    "u30": {
+     "total": 350.5,
+     "media": 25.04,
+     "jogos": 14
+    },
+    "u15": {
+     "total": 227.5,
+     "media": 32.5,
+     "jogos": 7
+    },
+    "u7": {
+     "total": 138.0,
+     "media": 46.0,
+     "jogos": 3
+    },
+    "epoca": {
+     "total": 566.5,
+     "media": 24.63,
+     "jogos": 23
+    }
+   },
+   "estado": "ACTIVE",
+   "regresso": null,
+   "fora_epoca": false
+  },
+  {
+   "id": 4066259,
+   "nome": "De'Aaron Fox",
+   "nba": "SA",
+   "posicoes": [
+    0,
+    1,
+    5,
+    11
+   ],
+   "situacao": "FREEAGENT",
+   "medias": {
+    "u30": {
+     "total": 345.5,
+     "media": 26.58,
+     "jogos": 13
+    },
+    "u15": {
+     "total": 172.5,
+     "media": 28.75,
+     "jogos": 6
+    },
+    "u7": {
+     "total": 137.5,
+     "media": 34.38,
+     "jogos": 4
+    },
+    "epoca": {
+     "total": 648.5,
+     "media": 30.88,
+     "jogos": 21
+    },
+    "proj": {
+     "total": 2979.0,
+     "media": 41.96,
+     "jogos": 71
+    }
+   },
+   "estado": "ACTIVE",
+   "regresso": null,
+   "fora_epoca": false
+  },
+  {
+   "id": 4066354,
+   "nome": "Payton Pritchard",
+   "nba": "BOS",
+   "posicoes": [
+    0,
+    1,
+    5,
+    11
+   ],
+   "situacao": "FREEAGENT",
+   "medias": {
+    "u30": {
+     "total": 404.0,
+     "media": 26.93,
+     "jogos": 15
+    },
+    "u15": {
+     "total": 204.0,
+     "media": 25.5,
+     "jogos": 8
+    },
+    "u7": {
+     "total": 135.5,
+     "media": 33.88,
+     "jogos": 4
+    },
+    "epoca": {
+     "total": 605.0,
+     "media": 26.3,
+     "jogos": 23
+    },
+    "proj": {
+     "total": 2396.0,
+     "media": 33.28,
+     "jogos": 72
+    }
+   },
+   "estado": "ACTIVE",
+   "regresso": null,
+   "fora_epoca": false
+  },
+  {
+   "id": 3936099,
+   "nome": "Derrick Jones Jr.",
+   "nba": "LAC",
+   "posicoes": [
+    2,
+    3,
+    6,
+    11
+   ],
+   "situacao": "FREEAGENT",
+   "medias": {
+    "u30": {
+     "total": 328.5,
+     "media": 25.27,
+     "jogos": 13
+    },
+    "u15": {
+     "total": 185.5,
+     "media": 26.5,
+     "jogos": 7
+    },
+    "u7": {
+     "total": 134.0,
+     "media": 44.67,
+     "jogos": 3
+    },
+    "epoca": {
+     "total": 544.5,
+     "media": 27.23,
+     "jogos": 20
+    },
+    "proj": {
+     "total": 1552.0,
+     "media": 22.82,
+     "jogos": 68
     }
    },
    "estado": "ACTIVE",
@@ -3042,9 +3244,9 @@
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 491.5,
-     "media": 30.72,
-     "jogos": 16
+     "total": 446.5,
+     "media": 29.77,
+     "jogos": 15
     },
     "u15": {
      "total": 252.5,
@@ -3052,9 +3254,9 @@
      "jogos": 7
     },
     "u7": {
-     "total": 165.5,
-     "media": 41.38,
-     "jogos": 4
+     "total": 133.0,
+     "media": 44.33,
+     "jogos": 3
     },
     "epoca": {
      "total": 724.5,
@@ -3084,9 +3286,9 @@
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 560.5,
-     "media": 35.03,
-     "jogos": 16
+     "total": 549.0,
+     "media": 36.6,
+     "jogos": 15
     },
     "u15": {
      "total": 257.0,
@@ -3094,9 +3296,9 @@
      "jogos": 7
     },
     "u7": {
-     "total": 164.5,
-     "media": 41.12,
-     "jogos": 4
+     "total": 130.0,
+     "media": 43.33,
+     "jogos": 3
     },
     "epoca": {
      "total": 767.0,
@@ -3114,39 +3316,41 @@
    "fora_epoca": false
   },
   {
-   "id": 3059318,
-   "nome": "Joel Embiid",
-   "nba": "PHI",
+   "id": 4433627,
+   "nome": "Keyonte George",
+   "nba": "UTAH",
    "posicoes": [
-    4,
+    0,
+    1,
+    5,
     11
    ],
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 528.5,
-     "media": 48.05,
-     "jogos": 11
+     "total": 529.5,
+     "media": 37.82,
+     "jogos": 14
     },
     "u15": {
-     "total": 235.5,
-     "media": 58.88,
-     "jogos": 4
+     "total": 234.0,
+     "media": 33.43,
+     "jogos": 7
     },
     "u7": {
-     "total": 164.0,
-     "media": 54.67,
+     "total": 129.5,
+     "media": 43.17,
      "jogos": 3
     },
     "epoca": {
-     "total": 778.5,
-     "media": 45.79,
-     "jogos": 17
+     "total": 827.5,
+     "media": 37.61,
+     "jogos": 22
     },
     "proj": {
-     "total": 2791.0,
-     "media": 51.69,
-     "jogos": 54
+     "total": 2676.0,
+     "media": 39.35,
+     "jogos": 68
     }
    },
    "estado": "ACTIVE",
@@ -3154,41 +3358,40 @@
    "fora_epoca": false
   },
   {
-   "id": 4278104,
-   "nome": "Michael Porter Jr.",
-   "nba": "BKN",
+   "id": 4279888,
+   "nome": "Ja Morant",
+   "nba": "POR",
    "posicoes": [
-    2,
-    3,
-    6,
+    0,
+    5,
     11
    ],
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 434.0,
-     "media": 33.38,
-     "jogos": 13
+     "total": 129.0,
+     "media": 32.25,
+     "jogos": 4
     },
     "u15": {
-     "total": 245.0,
-     "media": 35.0,
-     "jogos": 7
+     "total": 129.0,
+     "media": 32.25,
+     "jogos": 4
     },
     "u7": {
-     "total": 164.0,
-     "media": 41.0,
+     "total": 129.0,
+     "media": 32.25,
      "jogos": 4
     },
     "epoca": {
-     "total": 697.5,
+     "total": 279.0,
      "media": 34.88,
-     "jogos": 20
+     "jogos": 8
     },
     "proj": {
-     "total": 2873.0,
-     "media": 41.64,
-     "jogos": 69
+     "total": 2690.0,
+     "media": 41.38,
+     "jogos": 65
     }
    },
    "estado": "ACTIVE",
@@ -3196,41 +3399,39 @@
    "fora_epoca": false
   },
   {
-   "id": 4591725,
-   "nome": "Ryan Rollins",
-   "nba": "MIL",
+   "id": 4431680,
+   "nome": "Onyeka Okongwu",
+   "nba": "ATL",
    "posicoes": [
-    0,
-    1,
-    5,
+    4,
     11
    ],
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 383.0,
-     "media": 27.36,
-     "jogos": 14
+     "total": 459.5,
+     "media": 35.35,
+     "jogos": 13
     },
     "u15": {
-     "total": 234.5,
-     "media": 29.31,
-     "jogos": 8
+     "total": 184.5,
+     "media": 26.36,
+     "jogos": 7
     },
     "u7": {
-     "total": 163.0,
-     "media": 40.75,
+     "total": 128.5,
+     "media": 32.12,
      "jogos": 4
     },
     "epoca": {
-     "total": 533.5,
-     "media": 25.4,
-     "jogos": 21
+     "total": 772.0,
+     "media": 35.09,
+     "jogos": 22
     },
     "proj": {
-     "total": 2371.0,
-     "media": 34.36,
-     "jogos": 69
+     "total": 2693.0,
+     "media": 37.4,
+     "jogos": 72
     }
    },
    "estado": "ACTIVE",
@@ -3238,491 +3439,40 @@
    "fora_epoca": false
   },
   {
-   "id": 4395651,
-   "nome": "Coby White",
-   "nba": "CHA",
+   "id": 5142718,
+   "nome": "AJ Dybantsa",
+   "nba": "WSH",
    "posicoes": [
-    0,
-    1,
-    5,
+    2,
+    6,
     11
    ],
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 352.5,
-     "media": 29.38,
-     "jogos": 12
+     "total": 518.0,
+     "media": 37.0,
+     "jogos": 14
     },
     "u15": {
-     "total": 250.5,
-     "media": 41.75,
+     "total": 271.0,
+     "media": 45.17,
      "jogos": 6
     },
     "u7": {
-     "total": 162.5,
-     "media": 54.17,
+     "total": 128.5,
+     "media": 42.83,
      "jogos": 3
     },
     "epoca": {
-     "total": 354.5,
-     "media": 27.27,
-     "jogos": 13
+     "total": 638.0,
+     "media": 35.44,
+     "jogos": 18
     },
     "proj": {
-     "total": 2514.0,
-     "media": 34.92,
+     "total": 2816.0,
+     "media": 39.11,
      "jogos": 72
-    }
-   },
-   "estado": "ACTIVE",
-   "regresso": null,
-   "fora_epoca": false
-  },
-  {
-   "id": 4431736,
-   "nome": "Toumani Camara",
-   "nba": "POR",
-   "posicoes": [
-    2,
-    3,
-    6,
-    11
-   ],
-   "situacao": "FREEAGENT",
-   "medias": {
-    "u30": {
-     "total": 388.5,
-     "media": 24.28,
-     "jogos": 16
-    },
-    "u15": {
-     "total": 240.0,
-     "media": 30.0,
-     "jogos": 8
-    },
-    "u7": {
-     "total": 161.5,
-     "media": 40.38,
-     "jogos": 4
-    },
-    "epoca": {
-     "total": 555.0,
-     "media": 25.23,
-     "jogos": 22
-    },
-    "proj": {
-     "total": 1842.0,
-     "media": 24.56,
-     "jogos": 75
-    }
-   },
-   "estado": "ACTIVE",
-   "regresso": null,
-   "fora_epoca": false
-  },
-  {
-   "id": 3134908,
-   "nome": "Jakob Poeltl",
-   "nba": "TOR",
-   "posicoes": [
-    4,
-    11
-   ],
-   "situacao": "FREEAGENT",
-   "medias": {
-    "u30": {
-     "total": 519.5,
-     "media": 37.11,
-     "jogos": 14
-    },
-    "u15": {
-     "total": 245.5,
-     "media": 40.92,
-     "jogos": 6
-    },
-    "u7": {
-     "total": 159.5,
-     "media": 39.88,
-     "jogos": 4
-    },
-    "epoca": {
-     "total": 607.5,
-     "media": 31.97,
-     "jogos": 19
-    },
-    "proj": {
-     "total": 2440.0,
-     "media": 36.97,
-     "jogos": 66
-    }
-   },
-   "estado": "ACTIVE",
-   "regresso": null,
-   "fora_epoca": false
-  },
-  {
-   "id": 3936099,
-   "nome": "Derrick Jones Jr.",
-   "nba": "LAC",
-   "posicoes": [
-    2,
-    3,
-    6,
-    11
-   ],
-   "situacao": "FREEAGENT",
-   "medias": {
-    "u30": {
-     "total": 367.5,
-     "media": 26.25,
-     "jogos": 14
-    },
-    "u15": {
-     "total": 202.0,
-     "media": 25.25,
-     "jogos": 8
-    },
-    "u7": {
-     "total": 157.5,
-     "media": 39.38,
-     "jogos": 4
-    },
-    "epoca": {
-     "total": 544.5,
-     "media": 27.23,
-     "jogos": 20
-    },
-    "proj": {
-     "total": 1552.0,
-     "media": 22.82,
-     "jogos": 68
-    }
-   },
-   "estado": "ACTIVE",
-   "regresso": null,
-   "fora_epoca": false
-  },
-  {
-   "id": 4592492,
-   "nome": "Bones Hyland",
-   "nba": "MIN",
-   "posicoes": [
-    0,
-    5,
-    11
-   ],
-   "situacao": "FREEAGENT",
-   "medias": {
-    "u30": {
-     "total": 413.0,
-     "media": 27.53,
-     "jogos": 15
-    },
-    "u15": {
-     "total": 239.5,
-     "media": 29.94,
-     "jogos": 8
-    },
-    "u7": {
-     "total": 155.0,
-     "media": 38.75,
-     "jogos": 4
-    },
-    "epoca": {
-     "total": 558.5,
-     "media": 24.28,
-     "jogos": 23
-    },
-    "proj": {
-     "total": 1084.0,
-     "media": 17.48,
-     "jogos": 62
-    }
-   },
-   "estado": "ACTIVE",
-   "regresso": null,
-   "fora_epoca": false
-  },
-  {
-   "id": 4066259,
-   "nome": "De'Aaron Fox",
-   "nba": "SA",
-   "posicoes": [
-    0,
-    1,
-    5,
-    11
-   ],
-   "situacao": "FREEAGENT",
-   "medias": {
-    "u30": {
-     "total": 366.5,
-     "media": 26.18,
-     "jogos": 14
-    },
-    "u15": {
-     "total": 190.0,
-     "media": 27.14,
-     "jogos": 7
-    },
-    "u7": {
-     "total": 155.0,
-     "media": 31.0,
-     "jogos": 5
-    },
-    "epoca": {
-     "total": 648.5,
-     "media": 30.88,
-     "jogos": 21
-    },
-    "proj": {
-     "total": 2979.0,
-     "media": 41.96,
-     "jogos": 71
-    }
-   },
-   "estado": "ACTIVE",
-   "regresso": null,
-   "fora_epoca": false
-  },
-  {
-   "id": 4903027,
-   "nome": "Cedric Coward",
-   "nba": "MEM",
-   "posicoes": [
-    1,
-    2,
-    5,
-    6,
-    11
-   ],
-   "situacao": "FREEAGENT",
-   "medias": {
-    "u30": {
-     "total": 657.5,
-     "media": 41.09,
-     "jogos": 16
-    },
-    "u15": {
-     "total": 309.0,
-     "media": 38.62,
-     "jogos": 8
-    },
-    "u7": {
-     "total": 152.5,
-     "media": 38.12,
-     "jogos": 4
-    },
-    "epoca": {
-     "total": 872.5,
-     "media": 39.66,
-     "jogos": 22
-    },
-    "proj": {
-     "total": 2213.0,
-     "media": 32.07,
-     "jogos": 69
-    }
-   },
-   "estado": "ACTIVE",
-   "regresso": null,
-   "fora_epoca": false
-  },
-  {
-   "id": 5279133,
-   "nome": "Joan Beringer",
-   "nba": "MIN",
-   "posicoes": [
-    4,
-    11
-   ],
-   "situacao": "FREEAGENT",
-   "medias": {
-    "u30": {
-     "total": 367.0,
-     "media": 24.47,
-     "jogos": 15
-    },
-    "u15": {
-     "total": 236.5,
-     "media": 29.56,
-     "jogos": 8
-    },
-    "u7": {
-     "total": 151.0,
-     "media": 37.75,
-     "jogos": 4
-    },
-    "epoca": {
-     "total": 566.5,
-     "media": 24.63,
-     "jogos": 23
-    }
-   },
-   "estado": "ACTIVE",
-   "regresso": null,
-   "fora_epoca": false
-  },
-  {
-   "id": 4278049,
-   "nome": "Daniel Gafford",
-   "nba": "DAL",
-   "posicoes": [
-    4,
-    11
-   ],
-   "situacao": "FREEAGENT",
-   "medias": {
-    "u30": {
-     "total": 461.0,
-     "media": 30.73,
-     "jogos": 15
-    },
-    "u15": {
-     "total": 281.0,
-     "media": 40.14,
-     "jogos": 7
-    },
-    "u7": {
-     "total": 151.0,
-     "media": 37.75,
-     "jogos": 4
-    },
-    "epoca": {
-     "total": 720.0,
-     "media": 32.73,
-     "jogos": 22
-    },
-    "proj": {
-     "total": 2290.0,
-     "media": 33.68,
-     "jogos": 68
-    }
-   },
-   "estado": "ACTIVE",
-   "regresso": null,
-   "fora_epoca": false
-  },
-  {
-   "id": 3064514,
-   "nome": "Julius Randle",
-   "nba": "BKN",
-   "posicoes": [
-    3,
-    6,
-    11
-   ],
-   "situacao": "FREEAGENT",
-   "medias": {
-    "u30": {
-     "total": 574.0,
-     "media": 41.0,
-     "jogos": 14
-    },
-    "u15": {
-     "total": 298.5,
-     "media": 42.64,
-     "jogos": 7
-    },
-    "u7": {
-     "total": 149.0,
-     "media": 37.25,
-     "jogos": 4
-    },
-    "epoca": {
-     "total": 820.5,
-     "media": 39.07,
-     "jogos": 21
-    },
-    "proj": {
-     "total": 2990.0,
-     "media": 41.53,
-     "jogos": 72
-    }
-   },
-   "estado": "ACTIVE",
-   "regresso": null,
-   "fora_epoca": false
-  },
-  {
-   "id": 4592479,
-   "nome": "Julian Champagnie",
-   "nba": "SA",
-   "posicoes": [
-    2,
-    3,
-    6,
-    11
-   ],
-   "situacao": "FREEAGENT",
-   "medias": {
-    "u30": {
-     "total": 410.0,
-     "media": 24.12,
-     "jogos": 17
-    },
-    "u15": {
-     "total": 254.5,
-     "media": 28.28,
-     "jogos": 9
-    },
-    "u7": {
-     "total": 148.5,
-     "media": 29.7,
-     "jogos": 5
-    },
-    "epoca": {
-     "total": 595.5,
-     "media": 24.81,
-     "jogos": 24
-    },
-    "proj": {
-     "total": 1895.0,
-     "media": 23.11,
-     "jogos": 82
-    }
-   },
-   "estado": "ACTIVE",
-   "regresso": null,
-   "fora_epoca": false
-  },
-  {
-   "id": 4683678,
-   "nome": "Scoot Henderson",
-   "nba": "POR",
-   "posicoes": [
-    0,
-    1,
-    5,
-    11
-   ],
-   "situacao": "FREEAGENT",
-   "medias": {
-    "u30": {
-     "total": 296.0,
-     "media": 18.5,
-     "jogos": 16
-    },
-    "u15": {
-     "total": 243.5,
-     "media": 30.44,
-     "jogos": 8
-    },
-    "u7": {
-     "total": 147.0,
-     "media": 36.75,
-     "jogos": 4
-    },
-    "epoca": {
-     "total": 353.5,
-     "media": 16.07,
-     "jogos": 22
-    },
-    "proj": {
-     "total": 1769.0,
-     "media": 26.8,
-     "jogos": 66
     }
    },
    "estado": "ACTIVE",
@@ -3742,9 +3492,9 @@
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 485.5,
-     "media": 30.34,
-     "jogos": 16
+     "total": 473.5,
+     "media": 31.57,
+     "jogos": 15
     },
     "u15": {
      "total": 231.0,
@@ -3752,9 +3502,9 @@
      "jogos": 7
     },
     "u7": {
-     "total": 145.5,
-     "media": 36.38,
-     "jogos": 4
+     "total": 128.5,
+     "media": 42.83,
+     "jogos": 3
     },
     "epoca": {
      "total": 720.0,
@@ -3772,40 +3522,41 @@
    "fora_epoca": false
   },
   {
-   "id": 4277905,
-   "nome": "Trae Young",
-   "nba": "WSH",
+   "id": 4702382,
+   "nome": "Tristan da Silva",
+   "nba": "ORL",
    "posicoes": [
-    0,
-    5,
+    2,
+    3,
+    6,
     11
    ],
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 555.5,
-     "media": 37.03,
-     "jogos": 15
+     "total": 313.5,
+     "media": 28.5,
+     "jogos": 11
     },
     "u15": {
-     "total": 268.0,
-     "media": 44.67,
+     "total": 187.5,
+     "media": 31.25,
      "jogos": 6
     },
     "u7": {
-     "total": 141.5,
-     "media": 47.17,
+     "total": 128.0,
+     "media": 42.67,
      "jogos": 3
     },
     "epoca": {
-     "total": 848.0,
-     "media": 38.55,
-     "jogos": 22
+     "total": 497.0,
+     "media": 27.61,
+     "jogos": 18
     },
     "proj": {
-     "total": 3295.0,
-     "media": 46.41,
-     "jogos": 71
+     "total": 1383.0,
+     "media": 17.96,
+     "jogos": 77
     }
    },
    "estado": "ACTIVE",
@@ -3813,9 +3564,9 @@
    "fora_epoca": false
   },
   {
-   "id": 4396907,
-   "nome": "Darius Garland",
-   "nba": "LAC",
+   "id": 4592492,
+   "nome": "Bones Hyland",
+   "nba": "MIN",
    "posicoes": [
     0,
     5,
@@ -3824,72 +3575,29 @@
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 535.0,
-     "media": 38.21,
+     "total": 376.5,
+     "media": 26.89,
      "jogos": 14
     },
     "u15": {
-     "total": 281.5,
-     "media": 35.19,
-     "jogos": 8
+     "total": 234.0,
+     "media": 33.43,
+     "jogos": 7
     },
     "u7": {
-     "total": 141.5,
-     "media": 35.38,
-     "jogos": 4
+     "total": 126.5,
+     "media": 42.17,
+     "jogos": 3
     },
     "epoca": {
-     "total": 737.5,
-     "media": 35.12,
-     "jogos": 21
+     "total": 558.5,
+     "media": 24.28,
+     "jogos": 23
     },
     "proj": {
-     "total": 3011.0,
-     "media": 43.64,
-     "jogos": 69
-    }
-   },
-   "estado": "DAY_TO_DAY",
-   "regresso": null,
-   "fora_epoca": false
-  },
-  {
-   "id": 3147657,
-   "nome": "Mikal Bridges",
-   "nba": "NY",
-   "posicoes": [
-    1,
-    2,
-    5,
-    6,
-    11
-   ],
-   "situacao": "FREEAGENT",
-   "medias": {
-    "u30": {
-     "total": 428.5,
-     "media": 28.57,
-     "jogos": 15
-    },
-    "u15": {
-     "total": 246.5,
-     "media": 30.81,
-     "jogos": 8
-    },
-    "u7": {
-     "total": 140.5,
-     "media": 35.12,
-     "jogos": 4
-    },
-    "epoca": {
-     "total": 527.0,
-     "media": 23.95,
-     "jogos": 22
-    },
-    "proj": {
-     "total": 2914.0,
-     "media": 35.54,
-     "jogos": 82
+     "total": 1084.0,
+     "media": 17.48,
+     "jogos": 62
     }
    },
    "estado": "ACTIVE",
@@ -3920,9 +3628,9 @@
      "jogos": 7
     },
     "u7": {
-     "total": 139.5,
-     "media": 34.88,
-     "jogos": 4
+     "total": 125.0,
+     "media": 41.67,
+     "jogos": 3
     },
     "epoca": {
      "total": 526.0,
@@ -3940,39 +3648,41 @@
    "fora_epoca": false
   },
   {
-   "id": 3102530,
-   "nome": "Jusuf Nurkic",
-   "nba": "UTAH",
+   "id": 4683678,
+   "nome": "Scoot Henderson",
+   "nba": "POR",
    "posicoes": [
-    4,
+    0,
+    1,
+    5,
     11
    ],
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 138.5,
-     "media": 34.62,
-     "jogos": 4
+     "total": 306.0,
+     "media": 19.12,
+     "jogos": 16
     },
     "u15": {
-     "total": 138.5,
-     "media": 34.62,
-     "jogos": 4
+     "total": 204.0,
+     "media": 25.5,
+     "jogos": 8
     },
     "u7": {
-     "total": 138.5,
-     "media": 34.62,
+     "total": 124.5,
+     "media": 31.12,
      "jogos": 4
     },
     "epoca": {
-     "total": 138.5,
-     "media": 34.62,
-     "jogos": 4
+     "total": 370.5,
+     "media": 16.11,
+     "jogos": 23
     },
     "proj": {
-     "total": 1933.0,
-     "media": 30.2,
-     "jogos": 64
+     "total": 1769.0,
+     "media": 26.8,
+     "jogos": 66
     }
    },
    "estado": "ACTIVE",
@@ -3980,40 +3690,38 @@
    "fora_epoca": false
   },
   {
-   "id": 3934719,
-   "nome": "OG Anunoby",
-   "nba": "NY",
+   "id": 4278049,
+   "nome": "Daniel Gafford",
+   "nba": "DAL",
    "posicoes": [
-    2,
-    3,
-    6,
+    4,
     11
    ],
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 381.0,
-     "media": 34.64,
-     "jogos": 11
+     "total": 449.0,
+     "media": 32.07,
+     "jogos": 14
     },
     "u15": {
-     "total": 181.5,
-     "media": 45.38,
-     "jogos": 4
+     "total": 281.0,
+     "media": 40.14,
+     "jogos": 7
     },
     "u7": {
-     "total": 138.5,
-     "media": 46.17,
+     "total": 123.5,
+     "media": 41.17,
      "jogos": 3
     },
     "epoca": {
-     "total": 582.0,
-     "media": 32.33,
-     "jogos": 18
+     "total": 720.0,
+     "media": 32.73,
+     "jogos": 22
     },
     "proj": {
-     "total": 2397.0,
-     "media": 35.25,
+     "total": 2290.0,
+     "media": 33.68,
      "jogos": 68
     }
    },
@@ -4022,10 +3730,11 @@
    "fora_epoca": false
   },
   {
-   "id": 5082206,
-   "nome": "Brayden Burries",
+   "id": 4591725,
+   "nome": "Ryan Rollins",
    "nba": "MIL",
    "posicoes": [
+    0,
     1,
     5,
     11
@@ -4033,69 +3742,29 @@
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 496.5,
-     "media": 31.03,
-     "jogos": 16
+     "total": 346.0,
+     "media": 26.62,
+     "jogos": 13
     },
     "u15": {
-     "total": 274.0,
-     "media": 34.25,
-     "jogos": 8
+     "total": 197.5,
+     "media": 28.21,
+     "jogos": 7
     },
     "u7": {
-     "total": 137.5,
-     "media": 34.38,
-     "jogos": 4
+     "total": 121.0,
+     "media": 40.33,
+     "jogos": 3
     },
     "epoca": {
-     "total": 612.5,
-     "media": 26.63,
-     "jogos": 23
-    },
-    "proj": {
-     "total": 1804.0,
-     "media": 25.41,
-     "jogos": 71
-    }
-   },
-   "estado": "ACTIVE",
-   "regresso": null,
-   "fora_epoca": false
-  },
-  {
-   "id": 3448,
-   "nome": "Brook Lopez",
-   "nba": "LAC",
-   "posicoes": [
-    4,
-    11
-   ],
-   "situacao": "FREEAGENT",
-   "medias": {
-    "u30": {
-     "total": 474.0,
-     "media": 33.86,
-     "jogos": 14
-    },
-    "u15": {
-     "total": 238.5,
-     "media": 29.81,
-     "jogos": 8
-    },
-    "u7": {
-     "total": 137.0,
-     "media": 34.25,
-     "jogos": 4
-    },
-    "epoca": {
-     "total": 668.5,
-     "media": 31.83,
+     "total": 533.5,
+     "media": 25.4,
      "jogos": 21
     },
     "proj": {
-     "total": 1970.0,
-     "media": 27.36,
-     "jogos": 72
+     "total": 2371.0,
+     "media": 34.36,
+     "jogos": 69
     }
    },
    "estado": "ACTIVE",
@@ -4115,9 +3784,9 @@
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 607.0,
-     "media": 37.94,
-     "jogos": 16
+     "total": 573.0,
+     "media": 38.2,
+     "jogos": 15
     },
     "u15": {
      "total": 254.0,
@@ -4125,9 +3794,9 @@
      "jogos": 7
     },
     "u7": {
-     "total": 136.5,
-     "media": 34.12,
-     "jogos": 4
+     "total": 119.5,
+     "media": 39.83,
+     "jogos": 3
     },
     "epoca": {
      "total": 804.5,
@@ -4145,9 +3814,9 @@
    "fora_epoca": false
   },
   {
-   "id": 4397688,
-   "nome": "Trey Murphy III",
-   "nba": "NO",
+   "id": 4903027,
+   "nome": "Cedric Coward",
+   "nba": "MEM",
    "posicoes": [
     1,
     2,
@@ -4158,29 +3827,29 @@
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 273.5,
-     "media": 39.07,
-     "jogos": 7
+     "total": 624.5,
+     "media": 39.03,
+     "jogos": 16
     },
     "u15": {
-     "total": 197.0,
-     "media": 39.4,
-     "jogos": 5
+     "total": 285.0,
+     "media": 35.62,
+     "jogos": 8
     },
     "u7": {
-     "total": 135.5,
-     "media": 45.17,
-     "jogos": 3
+     "total": 119.5,
+     "media": 29.88,
+     "jogos": 4
     },
     "epoca": {
-     "total": 481.5,
-     "media": 34.39,
-     "jogos": 14
+     "total": 893.5,
+     "media": 38.85,
+     "jogos": 23
     },
     "proj": {
-     "total": 2626.0,
-     "media": 38.62,
-     "jogos": 68
+     "total": 2213.0,
+     "media": 32.07,
+     "jogos": 69
     }
    },
    "estado": "ACTIVE",
@@ -4188,36 +3857,36 @@
    "fora_epoca": false
   },
   {
-   "id": 4870562,
-   "nome": "Dominick Barlow",
-   "nba": "PHI",
+   "id": 4433083,
+   "nome": "Cam Spencer",
+   "nba": "MEM",
    "posicoes": [
-    3,
-    4,
-    6,
+    0,
+    1,
+    5,
     11
    ],
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 216.5,
-     "media": 36.08,
-     "jogos": 6
+     "total": 552.0,
+     "media": 34.5,
+     "jogos": 16
     },
     "u15": {
-     "total": 216.5,
-     "media": 36.08,
-     "jogos": 6
+     "total": 280.5,
+     "media": 35.06,
+     "jogos": 8
     },
     "u7": {
-     "total": 135.0,
-     "media": 45.0,
-     "jogos": 3
+     "total": 119.5,
+     "media": 29.88,
+     "jogos": 4
     },
     "epoca": {
-     "total": 216.5,
-     "media": 36.08,
-     "jogos": 6
+     "total": 797.0,
+     "media": 33.21,
+     "jogos": 24
     }
    },
    "estado": "ACTIVE",
@@ -4225,9 +3894,9 @@
    "fora_epoca": false
   },
   {
-   "id": 5149115,
-   "nome": "Allen Graves",
-   "nba": "TOR",
+   "id": 4997526,
+   "nome": "Ousmane Dieng",
+   "nba": "MIL",
    "posicoes": [
     2,
     6,
@@ -4236,24 +3905,354 @@
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 302.0,
-     "media": 21.57,
-     "jogos": 14
+     "total": 166.5,
+     "media": 23.79,
+     "jogos": 7
     },
     "u15": {
-     "total": 211.0,
-     "media": 35.17,
-     "jogos": 6
+     "total": 119.0,
+     "media": 39.67,
+     "jogos": 3
     },
     "u7": {
-     "total": 134.5,
-     "media": 33.62,
+     "total": 119.0,
+     "media": 39.67,
+     "jogos": 3
+    },
+    "epoca": {
+     "total": 186.0,
+     "media": 14.31,
+     "jogos": 13
+    }
+   },
+   "estado": "ACTIVE",
+   "regresso": null,
+   "fora_epoca": false
+  },
+  {
+   "id": 4592479,
+   "nome": "Julian Champagnie",
+   "nba": "SA",
+   "posicoes": [
+    2,
+    3,
+    6,
+    11
+   ],
+   "situacao": "FREEAGENT",
+   "medias": {
+    "u30": {
+     "total": 407.5,
+     "media": 25.47,
+     "jogos": 16
+    },
+    "u15": {
+     "total": 222.5,
+     "media": 27.81,
+     "jogos": 8
+    },
+    "u7": {
+     "total": 118.5,
+     "media": 29.62,
      "jogos": 4
     },
     "epoca": {
-     "total": 408.5,
-     "media": 19.45,
+     "total": 595.5,
+     "media": 24.81,
+     "jogos": 24
+    },
+    "proj": {
+     "total": 1895.0,
+     "media": 23.11,
+     "jogos": 82
+    }
+   },
+   "estado": "ACTIVE",
+   "regresso": null,
+   "fora_epoca": false
+  },
+  {
+   "id": 3059318,
+   "nome": "Joel Embiid",
+   "nba": "PHI",
+   "posicoes": [
+    4,
+    11
+   ],
+   "situacao": "FREEAGENT",
+   "medias": {
+    "u30": {
+     "total": 475.5,
+     "media": 47.55,
+     "jogos": 10
+    },
+    "u15": {
+     "total": 235.5,
+     "media": 58.88,
+     "jogos": 4
+    },
+    "u7": {
+     "total": 118.0,
+     "media": 59.0,
+     "jogos": 2
+    },
+    "epoca": {
+     "total": 778.5,
+     "media": 45.79,
+     "jogos": 17
+    },
+    "proj": {
+     "total": 2791.0,
+     "media": 51.69,
+     "jogos": 54
+    }
+   },
+   "estado": "ACTIVE",
+   "regresso": null,
+   "fora_epoca": false
+  },
+  {
+   "id": 4431736,
+   "nome": "Toumani Camara",
+   "nba": "POR",
+   "posicoes": [
+    2,
+    3,
+    6,
+    11
+   ],
+   "situacao": "FREEAGENT",
+   "medias": {
+    "u30": {
+     "total": 382.5,
+     "media": 23.91,
+     "jogos": 16
+    },
+    "u15": {
+     "total": 189.5,
+     "media": 23.69,
+     "jogos": 8
+    },
+    "u7": {
+     "total": 116.5,
+     "media": 29.12,
+     "jogos": 4
+    },
+    "epoca": {
+     "total": 560.5,
+     "media": 24.37,
+     "jogos": 23
+    },
+    "proj": {
+     "total": 1842.0,
+     "media": 24.56,
+     "jogos": 75
+    }
+   },
+   "estado": "ACTIVE",
+   "regresso": null,
+   "fora_epoca": false
+  },
+  {
+   "id": 4711294,
+   "nome": "Matas Buzelis",
+   "nba": "CHI",
+   "posicoes": [
+    2,
+    3,
+    6,
+    11
+   ],
+   "situacao": "FREEAGENT",
+   "medias": {
+    "u30": {
+     "total": 438.5,
+     "media": 33.73,
+     "jogos": 13
+    },
+    "u15": {
+     "total": 225.5,
+     "media": 32.21,
+     "jogos": 7
+    },
+    "u7": {
+     "total": 116.5,
+     "media": 38.83,
+     "jogos": 3
+    },
+    "epoca": {
+     "total": 589.5,
+     "media": 28.07,
      "jogos": 21
+    },
+    "proj": {
+     "total": 2532.0,
+     "media": 34.22,
+     "jogos": 74
+    }
+   },
+   "estado": "ACTIVE",
+   "regresso": null,
+   "fora_epoca": false
+  },
+  {
+   "id": 3064514,
+   "nome": "Julius Randle",
+   "nba": "BKN",
+   "posicoes": [
+    3,
+    6,
+    11
+   ],
+   "situacao": "FREEAGENT",
+   "medias": {
+    "u30": {
+     "total": 534.5,
+     "media": 41.12,
+     "jogos": 13
+    },
+    "u15": {
+     "total": 298.5,
+     "media": 42.64,
+     "jogos": 7
+    },
+    "u7": {
+     "total": 115.5,
+     "media": 38.5,
+     "jogos": 3
+    },
+    "epoca": {
+     "total": 820.5,
+     "media": 39.07,
+     "jogos": 21
+    },
+    "proj": {
+     "total": 2990.0,
+     "media": 41.53,
+     "jogos": 72
+    }
+   },
+   "estado": "ACTIVE",
+   "regresso": null,
+   "fora_epoca": false
+  },
+  {
+   "id": 4900671,
+   "nome": "Ajay Mitchell",
+   "nba": "OKC",
+   "posicoes": [
+    0,
+    1,
+    5,
+    11
+   ],
+   "situacao": "FREEAGENT",
+   "medias": {
+    "u30": {
+     "total": 396.0,
+     "media": 33.0,
+     "jogos": 12
+    },
+    "u15": {
+     "total": 218.0,
+     "media": 31.14,
+     "jogos": 7
+    },
+    "u7": {
+     "total": 115.0,
+     "media": 38.33,
+     "jogos": 3
+    },
+    "epoca": {
+     "total": 709.0,
+     "media": 35.45,
+     "jogos": 20
+    },
+    "proj": {
+     "total": 2582.0,
+     "media": 36.37,
+     "jogos": 71
+    }
+   },
+   "estado": "ACTIVE",
+   "regresso": null,
+   "fora_epoca": false
+  },
+  {
+   "id": 4594326,
+   "nome": "Kris Murray",
+   "nba": "MEM",
+   "posicoes": [
+    3,
+    6,
+    11
+   ],
+   "situacao": "FREEAGENT",
+   "medias": {
+    "u30": {
+     "total": 266.5,
+     "media": 17.77,
+     "jogos": 15
+    },
+    "u15": {
+     "total": 226.5,
+     "media": 28.31,
+     "jogos": 8
+    },
+    "u7": {
+     "total": 115.0,
+     "media": 28.75,
+     "jogos": 4
+    },
+    "epoca": {
+     "total": 311.5,
+     "media": 15.57,
+     "jogos": 20
+    },
+    "proj": {
+     "total": 1036.0,
+     "media": 15.24,
+     "jogos": 68
+    }
+   },
+   "estado": "ACTIVE",
+   "regresso": null,
+   "fora_epoca": false
+  },
+  {
+   "id": 4277847,
+   "nome": "Wendell Carter Jr.",
+   "nba": "ORL",
+   "posicoes": [
+    4,
+    11
+   ],
+   "situacao": "FREEAGENT",
+   "medias": {
+    "u30": {
+     "total": 468.5,
+     "media": 36.04,
+     "jogos": 13
+    },
+    "u15": {
+     "total": 207.5,
+     "media": 34.58,
+     "jogos": 6
+    },
+    "u7": {
+     "total": 114.5,
+     "media": 38.17,
+     "jogos": 3
+    },
+    "epoca": {
+     "total": 691.0,
+     "media": 34.55,
+     "jogos": 20
+    },
+    "proj": {
+     "total": 1789.0,
+     "media": 24.85,
+     "jogos": 72
     }
    },
    "estado": "ACTIVE",
@@ -4273,19 +4272,19 @@
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 557.0,
-     "media": 39.79,
-     "jogos": 14
+     "total": 518.0,
+     "media": 39.85,
+     "jogos": 13
     },
     "u15": {
-     "total": 365.5,
-     "media": 52.21,
-     "jogos": 7
+     "total": 335.0,
+     "media": 55.83,
+     "jogos": 6
     },
     "u7": {
-     "total": 106.0,
-     "media": 35.33,
-     "jogos": 3
+     "total": 74.5,
+     "media": 37.25,
+     "jogos": 2
     },
     "epoca": {
      "total": 849.0,
@@ -4303,81 +4302,40 @@
    "fora_epoca": false
   },
   {
-   "id": 3995,
-   "nome": "Jrue Holiday",
-   "nba": "POR",
+   "id": 4397002,
+   "nome": "Ayo Dosunmu",
+   "nba": "MIN",
    "posicoes": [
     0,
     1,
     5,
     11
    ],
-   "situacao": "FREEAGENT",
+   "situacao": "WAIVERS",
    "medias": {
     "u30": {
-     "total": 475.5,
-     "media": 29.72,
-     "jogos": 16
+     "total": 528.5,
+     "media": 37.75,
+     "jogos": 14
     },
     "u15": {
-     "total": 277.0,
-     "media": 34.62,
-     "jogos": 8
+     "total": 280.0,
+     "media": 40.0,
+     "jogos": 7
     },
     "u7": {
-     "total": 107.0,
-     "media": 26.75,
-     "jogos": 4
-    },
-    "epoca": {
-     "total": 693.0,
-     "media": 31.5,
-     "jogos": 22
-    },
-    "proj": {
-     "total": 2011.0,
-     "media": 29.57,
-     "jogos": 68
-    }
-   },
-   "estado": "DAY_TO_DAY",
-   "regresso": null,
-   "fora_epoca": false
-  },
-  {
-   "id": 5142718,
-   "nome": "AJ Dybantsa",
-   "nba": "WSH",
-   "posicoes": [
-    2,
-    6,
-    11
-   ],
-   "situacao": "FREEAGENT",
-   "medias": {
-    "u30": {
-     "total": 536.0,
-     "media": 35.73,
-     "jogos": 15
-    },
-    "u15": {
-     "total": 271.0,
-     "media": 45.17,
-     "jogos": 6
-    },
-    "u7": {
-     "total": 128.5,
-     "media": 42.83,
+     "total": 100.0,
+     "media": 33.33,
      "jogos": 3
     },
     "epoca": {
-     "total": 638.0,
-     "media": 35.44,
-     "jogos": 18
+     "total": 898.5,
+     "media": 39.07,
+     "jogos": 23
     },
     "proj": {
-     "total": 2816.0,
-     "media": 39.11,
+     "total": 2426.0,
+     "media": 33.69,
      "jogos": 72
     }
    },
@@ -4386,50 +4344,8 @@
    "fora_epoca": false
   },
   {
-   "id": 4066648,
-   "nome": "Rui Hachimura",
-   "nba": "LAC",
-   "posicoes": [
-    2,
-    3,
-    6,
-    11
-   ],
-   "situacao": "FREEAGENT",
-   "medias": {
-    "u30": {
-     "total": 428.5,
-     "media": 32.96,
-     "jogos": 13
-    },
-    "u15": {
-     "total": 270.5,
-     "media": 38.64,
-     "jogos": 7
-    },
-    "u7": {
-     "total": 118.5,
-     "media": 39.5,
-     "jogos": 3
-    },
-    "epoca": {
-     "total": 529.0,
-     "media": 29.39,
-     "jogos": 18
-    },
-    "proj": {
-     "total": 1897.0,
-     "media": 26.72,
-     "jogos": 71
-    }
-   },
-   "estado": "DAY_TO_DAY",
-   "regresso": null,
-   "fora_epoca": false
-  },
-  {
-   "id": 4433083,
-   "nome": "Cam Spencer",
+   "id": 4065733,
+   "nome": "Ty Jerome",
    "nba": "MEM",
    "posicoes": [
     0,
@@ -4440,67 +4356,32 @@
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 539.5,
-     "media": 33.72,
-     "jogos": 16
+     "total": 397.0,
+     "media": 33.08,
+     "jogos": 12
     },
     "u15": {
-     "total": 266.5,
-     "media": 33.31,
+     "total": 257.5,
+     "media": 32.19,
      "jogos": 8
     },
     "u7": {
-     "total": 122.5,
-     "media": 30.62,
+     "total": 98.0,
+     "media": 24.5,
      "jogos": 4
     },
     "epoca": {
-     "total": 747.0,
-     "media": 32.48,
-     "jogos": 23
+     "total": 742.5,
+     "media": 39.08,
+     "jogos": 19
+    },
+    "proj": {
+     "total": 3259.0,
+     "media": 47.23,
+     "jogos": 69
     }
    },
    "estado": "ACTIVE",
-   "regresso": null,
-   "fora_epoca": false
-  },
-  {
-   "id": 3032976,
-   "nome": "Rudy Gobert",
-   "nba": "MIN",
-   "posicoes": [
-    4,
-    11
-   ],
-   "situacao": "FREEAGENT",
-   "medias": {
-    "u30": {
-     "total": 468.0,
-     "media": 33.43,
-     "jogos": 14
-    },
-    "u15": {
-     "total": 257.0,
-     "media": 36.71,
-     "jogos": 7
-    },
-    "u7": {
-     "total": 130.5,
-     "media": 43.5,
-     "jogos": 3
-    },
-    "epoca": {
-     "total": 650.0,
-     "media": 30.95,
-     "jogos": 21
-    },
-    "proj": {
-     "total": 2809.0,
-     "media": 39.01,
-     "jogos": 72
-    }
-   },
-   "estado": "DAY_TO_DAY",
    "regresso": null,
    "fora_epoca": false
   },
@@ -4515,9 +4396,9 @@
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 471.0,
-     "media": 33.64,
-     "jogos": 14
+     "total": 469.5,
+     "media": 36.12,
+     "jogos": 13
     },
     "u15": {
      "total": 255.5,
@@ -4525,9 +4406,9 @@
      "jogos": 7
     },
     "u7": {
-     "total": 109.5,
-     "media": 27.38,
-     "jogos": 4
+     "total": 93.0,
+     "media": 31.0,
+     "jogos": 3
     },
     "epoca": {
      "total": 559.0,
@@ -4538,6 +4419,47 @@
      "total": 2890.0,
      "media": 41.88,
      "jogos": 69
+    }
+   },
+   "estado": "ACTIVE",
+   "regresso": null,
+   "fora_epoca": false
+  },
+  {
+   "id": 5082206,
+   "nome": "Brayden Burries",
+   "nba": "MIL",
+   "posicoes": [
+    1,
+    5,
+    11
+   ],
+   "situacao": "FREEAGENT",
+   "medias": {
+    "u30": {
+     "total": 478.5,
+     "media": 31.9,
+     "jogos": 15
+    },
+    "u15": {
+     "total": 249.0,
+     "media": 35.57,
+     "jogos": 7
+    },
+    "u7": {
+     "total": 105.0,
+     "media": 35.0,
+     "jogos": 3
+    },
+    "epoca": {
+     "total": 612.5,
+     "media": 26.63,
+     "jogos": 23
+    },
+    "proj": {
+     "total": 1804.0,
+     "media": 25.41,
+     "jogos": 71
     }
    },
    "estado": "ACTIVE",
@@ -4558,9 +4480,9 @@
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 364.0,
-     "media": 30.33,
-     "jogos": 12
+     "total": 345.0,
+     "media": 31.36,
+     "jogos": 11
     },
     "u15": {
      "total": 248.5,
@@ -4588,41 +4510,81 @@
    "fora_epoca": false
   },
   {
-   "id": 4433247,
-   "nome": "Jonathan Kuminga",
-   "nba": "MIN",
+   "id": 3134908,
+   "nome": "Jakob Poeltl",
+   "nba": "TOR",
    "posicoes": [
-    2,
-    3,
-    6,
+    4,
     11
    ],
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 398.0,
-     "media": 28.43,
-     "jogos": 14
+     "total": 498.5,
+     "media": 38.35,
+     "jogos": 13
     },
     "u15": {
-     "total": 247.5,
-     "media": 30.94,
-     "jogos": 8
+     "total": 245.5,
+     "media": 40.92,
+     "jogos": 6
     },
     "u7": {
-     "total": 132.5,
-     "media": 33.12,
-     "jogos": 4
+     "total": 105.0,
+     "media": 35.0,
+     "jogos": 3
     },
     "epoca": {
-     "total": 664.5,
-     "media": 30.2,
-     "jogos": 22
+     "total": 607.5,
+     "media": 31.97,
+     "jogos": 19
     },
     "proj": {
-     "total": 1972.0,
-     "media": 29.43,
-     "jogos": 67
+     "total": 2440.0,
+     "media": 36.97,
+     "jogos": 66
+    }
+   },
+   "estado": "ACTIVE",
+   "regresso": null,
+   "fora_epoca": false
+  },
+  {
+   "id": 4395724,
+   "nome": "Immanuel Quickley",
+   "nba": "TOR",
+   "posicoes": [
+    0,
+    1,
+    5,
+    11
+   ],
+   "situacao": "FREEAGENT",
+   "medias": {
+    "u30": {
+     "total": 422.0,
+     "media": 42.2,
+     "jogos": 10
+    },
+    "u15": {
+     "total": 245.0,
+     "media": 49.0,
+     "jogos": 5
+    },
+    "u7": {
+     "total": 94.0,
+     "media": 47.0,
+     "jogos": 2
+    },
+    "epoca": {
+     "total": 702.5,
+     "media": 39.03,
+     "jogos": 18
+    },
+    "proj": {
+     "total": 2370.0,
+     "media": 36.46,
+     "jogos": 65
     }
    },
    "estado": "ACTIVE",
@@ -4642,9 +4604,9 @@
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 519.5,
-     "media": 39.96,
-     "jogos": 13
+     "total": 499.5,
+     "media": 41.62,
+     "jogos": 12
     },
     "u15": {
      "total": 245.0,
@@ -4684,9 +4646,9 @@
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 365.0,
-     "media": 40.56,
-     "jogos": 9
+     "total": 350.5,
+     "media": 43.81,
+     "jogos": 8
     },
     "u15": {
      "total": 241.5,
@@ -4714,6 +4676,48 @@
    "fora_epoca": false
   },
   {
+   "id": 4278562,
+   "nome": "Paul Reed",
+   "nba": "DET",
+   "posicoes": [
+    3,
+    4,
+    6,
+    11
+   ],
+   "situacao": "FREEAGENT",
+   "medias": {
+    "u30": {
+     "total": 449.0,
+     "media": 34.54,
+     "jogos": 13
+    },
+    "u15": {
+     "total": 240.0,
+     "media": 34.29,
+     "jogos": 7
+    },
+    "u7": {
+     "total": 94.5,
+     "media": 31.5,
+     "jogos": 3
+    },
+    "epoca": {
+     "total": 742.0,
+     "media": 35.33,
+     "jogos": 21
+    },
+    "proj": {
+     "total": 1453.0,
+     "media": 23.06,
+     "jogos": 63
+    }
+   },
+   "estado": "DAY_TO_DAY",
+   "regresso": null,
+   "fora_epoca": false
+  },
+  {
    "id": 4431767,
    "nome": "Christian Braun",
    "nba": "DEN",
@@ -4727,9 +4731,9 @@
    "situacao": "FREEAGENT",
    "medias": {
     "u30": {
-     "total": 440.5,
-     "media": 33.88,
-     "jogos": 13
+     "total": 410.0,
+     "media": 34.17,
+     "jogos": 12
     },
     "u15": {
      "total": 239.0,
@@ -4737,9 +4741,9 @@
      "jogos": 6
     },
     "u7": {
-     "total": 92.5,
-     "media": 30.83,
-     "jogos": 3
+     "total": 45.0,
+     "media": 22.5,
+     "jogos": 2
     },
     "epoca": {
      "total": 653.0,
@@ -4750,6 +4754,172 @@
      "total": 1658.0,
      "media": 25.51,
      "jogos": 65
+    }
+   },
+   "estado": "ACTIVE",
+   "regresso": null,
+   "fora_epoca": false
+  },
+  {
+   "id": 4396907,
+   "nome": "Darius Garland",
+   "nba": "LAC",
+   "posicoes": [
+    0,
+    5,
+    11
+   ],
+   "situacao": "FREEAGENT",
+   "medias": {
+    "u30": {
+     "total": 489.5,
+     "media": 37.65,
+     "jogos": 13
+    },
+    "u15": {
+     "total": 237.5,
+     "media": 33.93,
+     "jogos": 7
+    },
+    "u7": {
+     "total": 110.0,
+     "media": 36.67,
+     "jogos": 3
+    },
+    "epoca": {
+     "total": 737.5,
+     "media": 35.12,
+     "jogos": 21
+    },
+    "proj": {
+     "total": 3011.0,
+     "media": 43.64,
+     "jogos": 69
+    }
+   },
+   "estado": "ACTIVE",
+   "regresso": null,
+   "fora_epoca": false
+  },
+  {
+   "id": 4066648,
+   "nome": "Rui Hachimura",
+   "nba": "LAC",
+   "posicoes": [
+    2,
+    3,
+    6,
+    11
+   ],
+   "situacao": "FREEAGENT",
+   "medias": {
+    "u30": {
+     "total": 387.5,
+     "media": 32.29,
+     "jogos": 12
+    },
+    "u15": {
+     "total": 233.0,
+     "media": 38.83,
+     "jogos": 6
+    },
+    "u7": {
+     "total": 84.0,
+     "media": 42.0,
+     "jogos": 2
+    },
+    "epoca": {
+     "total": 529.0,
+     "media": 29.39,
+     "jogos": 18
+    },
+    "proj": {
+     "total": 1897.0,
+     "media": 26.72,
+     "jogos": 71
+    }
+   },
+   "estado": "ACTIVE",
+   "regresso": null,
+   "fora_epoca": false
+  },
+  {
+   "id": 3032976,
+   "nome": "Rudy Gobert",
+   "nba": "MIN",
+   "posicoes": [
+    4,
+    11
+   ],
+   "situacao": "FREEAGENT",
+   "medias": {
+    "u30": {
+     "total": 422.0,
+     "media": 32.46,
+     "jogos": 13
+    },
+    "u15": {
+     "total": 231.5,
+     "media": 38.58,
+     "jogos": 6
+    },
+    "u7": {
+     "total": 91.0,
+     "media": 45.5,
+     "jogos": 2
+    },
+    "epoca": {
+     "total": 650.0,
+     "media": 30.95,
+     "jogos": 21
+    },
+    "proj": {
+     "total": 2809.0,
+     "media": 39.01,
+     "jogos": 72
+    }
+   },
+   "estado": "ACTIVE",
+   "regresso": null,
+   "fora_epoca": false
+  },
+  {
+   "id": 5174563,
+   "nome": "Kyshawn George",
+   "nba": "WSH",
+   "posicoes": [
+    1,
+    2,
+    5,
+    6,
+    11
+   ],
+   "situacao": "FREEAGENT",
+   "medias": {
+    "u30": {
+     "total": 533.0,
+     "media": 38.07,
+     "jogos": 14
+    },
+    "u15": {
+     "total": 228.5,
+     "media": 38.08,
+     "jogos": 6
+    },
+    "u7": {
+     "total": 111.5,
+     "media": 37.17,
+     "jogos": 3
+    },
+    "epoca": {
+     "total": 812.0,
+     "media": 36.91,
+     "jogos": 22
+    },
+    "proj": {
+     "total": 2084.0,
+     "media": 31.58,
+     "jogos": 66
     }
    },
    "estado": "ACTIVE",
@@ -5532,12 +5702,20 @@
    "NO",
    "TOR"
   ],
+  "50": [
+   "ATL",
+   "BOS",
+   "MEM",
+   "SA"
+  ],
   "52": [
    "BKN",
    "CHA",
    "CHI",
    "CLE",
+   "DAL",
    "DEN",
+   "DET",
    "GS",
    "HOU",
    "IND",
@@ -5550,7 +5728,9 @@
    "NY",
    "OKC",
    "ORL",
+   "PHI",
    "PHX",
+   "POR",
    "SAC",
    "TOR",
    "UTAH",
