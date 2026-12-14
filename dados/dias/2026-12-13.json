@@ -1,0 +1,959 @@
+{
+ "data": "2026-12-13",
+ "periodo": 55,
+ "equipas": [
+  {
+   "id": 1,
+   "nome": "Portela Lakers",
+   "abrev": "PTL",
+   "pontos": 177.5,
+   "jogos": 4,
+   "jogadores": [
+    {
+     "id": 3112335,
+     "nome": "Nikola Jokic",
+     "nba": "DEN",
+     "lugar": 11,
+     "posicoes": [
+      4,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 4433134,
+     "nome": "Scottie Barnes",
+     "nba": "TOR",
+     "lugar": 1,
+     "posicoes": [
+      1,
+      2,
+      5,
+      6,
+      11
+     ],
+     "pontos": 67.0,
+     "jogou": true,
+     "tinha_jogo": true,
+     "linha": {
+      "min": 35,
+      "pts": 24,
+      "res": 14,
+      "ast": 6,
+      "rb": 2,
+      "dl": 0,
+      "per": 2
+     }
+    },
+    {
+     "id": 4065648,
+     "nome": "Jayson Tatum",
+     "nba": "BOS",
+     "lugar": 2,
+     "posicoes": [
+      2,
+      3,
+      6,
+      11
+     ],
+     "pontos": 63.0,
+     "jogou": true,
+     "tinha_jogo": true,
+     "linha": {
+      "min": 38,
+      "pts": 36,
+      "res": 6,
+      "ast": 11,
+      "rb": 1,
+      "dl": 0,
+      "per": 6
+     }
+    },
+    {
+     "id": 3945274,
+     "nome": "Luka Doncic",
+     "nba": "LAL",
+     "lugar": 0,
+     "posicoes": [
+      0,
+      5,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 4066261,
+     "nome": "Bam Adebayo",
+     "nba": "MIA",
+     "lugar": 12,
+     "posicoes": [
+      3,
+      4,
+      6,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 3136193,
+     "nome": "Devin Booker",
+     "nba": "PHX",
+     "lugar": 12,
+     "posicoes": [
+      0,
+      1,
+      5,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 4433136,
+     "nome": "Walker Kessler",
+     "nba": "LAL",
+     "lugar": 11,
+     "posicoes": [
+      4,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 4066457,
+     "nome": "Austin Reaves",
+     "nba": "LAL",
+     "lugar": 12,
+     "posicoes": [
+      0,
+      1,
+      5,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 6583,
+     "nome": "Anthony Davis",
+     "nba": "WSH",
+     "lugar": 6,
+     "posicoes": [
+      3,
+      4,
+      6,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 4251,
+     "nome": "Paul George",
+     "nba": "BOS",
+     "lugar": 13,
+     "posicoes": [
+      2,
+      3,
+      6,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": true
+    },
+    {
+     "id": 4566434,
+     "nome": "Franz Wagner",
+     "nba": "ORL",
+     "lugar": 11,
+     "posicoes": [
+      2,
+      3,
+      6,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 4278053,
+     "nome": "Davion Mitchell",
+     "nba": "MIA",
+     "lugar": 5,
+     "posicoes": [
+      0,
+      5,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 3155942,
+     "nome": "Domantas Sabonis",
+     "nba": "SAC",
+     "lugar": 4,
+     "posicoes": [
+      3,
+      4,
+      6,
+      11
+     ],
+     "pontos": 18.0,
+     "jogou": true,
+     "tinha_jogo": true,
+     "linha": {
+      "min": 19,
+      "pts": 6,
+      "res": 7,
+      "ast": 1,
+      "rb": 0,
+      "dl": 2,
+      "per": 2
+     }
+    },
+    {
+     "id": 4684742,
+     "nome": "Ausar Thompson",
+     "nba": "DET",
+     "lugar": 3,
+     "posicoes": [
+      2,
+      3,
+      6,
+      11
+     ],
+     "pontos": 29.5,
+     "jogou": true,
+     "tinha_jogo": true,
+     "linha": {
+      "min": 30,
+      "pts": 9,
+      "res": 8,
+      "ast": 2,
+      "rb": 0,
+      "dl": 5,
+      "per": 4
+     }
+    }
+   ]
+  },
+  {
+   "id": 2,
+   "nome": "Lisbon Lebron’s",
+   "abrev": "Ll",
+   "pontos": 240.5,
+   "jogos": 5,
+   "jogadores": [
+    {
+     "id": 4278073,
+     "nome": "Shai Gilgeous-Alexander",
+     "nba": "OKC",
+     "lugar": 5,
+     "posicoes": [
+      0,
+      5,
+      11
+     ],
+     "pontos": 63.0,
+     "jogou": true,
+     "tinha_jogo": true,
+     "linha": {
+      "min": 36,
+      "pts": 32,
+      "res": 1,
+      "ast": 4,
+      "rb": 2,
+      "dl": 0,
+      "per": 2
+     }
+    },
+    {
+     "id": 3032977,
+     "nome": "Giannis Antetokounmpo",
+     "nba": "MIA",
+     "lugar": 11,
+     "posicoes": [
+      3,
+      4,
+      6,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 4683021,
+     "nome": "Deni Avdija",
+     "nba": "POR",
+     "lugar": 11,
+     "posicoes": [
+      2,
+      3,
+      6,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 4871144,
+     "nome": "Alperen Sengun",
+     "nba": "HOU",
+     "lugar": 4,
+     "posicoes": [
+      4,
+      11
+     ],
+     "pontos": 56.5,
+     "jogou": true,
+     "tinha_jogo": true,
+     "linha": {
+      "min": 33,
+      "pts": 18,
+      "res": 8,
+      "ast": 11,
+      "rb": 1,
+      "dl": 0,
+      "per": 6
+     }
+    },
+    {
+     "id": 3936299,
+     "nome": "Jamal Murray",
+     "nba": "DEN",
+     "lugar": 11,
+     "posicoes": [
+      0,
+      5,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 4395628,
+     "nome": "Zion Williamson",
+     "nba": "NO",
+     "lugar": 6,
+     "posicoes": [
+      3,
+      4,
+      6,
+      11
+     ],
+     "pontos": 51.0,
+     "jogou": true,
+     "tinha_jogo": true,
+     "linha": {
+      "min": 35,
+      "pts": 23,
+      "res": 3,
+      "ast": 3,
+      "rb": 0,
+      "dl": 3,
+      "per": 4
+     }
+    },
+    {
+     "id": 3917376,
+     "nome": "Jaylen Brown",
+     "nba": "PHI",
+     "lugar": 13,
+     "posicoes": [
+      1,
+      2,
+      5,
+      6,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 4869342,
+     "nome": "Dyson Daniels",
+     "nba": "ATL",
+     "lugar": 12,
+     "posicoes": [
+      0,
+      1,
+      5,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 3149673,
+     "nome": "Pascal Siakam",
+     "nba": "IND",
+     "lugar": 3,
+     "posicoes": [
+      3,
+      6,
+      11
+     ],
+     "pontos": 46.5,
+     "jogou": true,
+     "tinha_jogo": true,
+     "linha": {
+      "min": 30,
+      "pts": 19,
+      "res": 5,
+      "ast": 3,
+      "rb": 2,
+      "dl": 2,
+      "per": 1
+     }
+    },
+    {
+     "id": 4396993,
+     "nome": "Tyrese Haliburton",
+     "nba": "IND",
+     "lugar": 0,
+     "posicoes": [
+      0,
+      1,
+      5,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": true
+    },
+    {
+     "id": 1966,
+     "nome": "LeBron James",
+     "nba": "PHI",
+     "lugar": 12,
+     "posicoes": [
+      2,
+      3,
+      6,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 3975,
+     "nome": "Stephen Curry",
+     "nba": "GS",
+     "lugar": 12,
+     "posicoes": [
+      0,
+      5,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 4432158,
+     "nome": "Evan Mobley",
+     "nba": "CLE",
+     "lugar": 12,
+     "posicoes": [
+      3,
+      4,
+      6,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 4395625,
+     "nome": "RJ Barrett",
+     "nba": "TOR",
+     "lugar": 2,
+     "posicoes": [
+      1,
+      2,
+      5,
+      6,
+      11
+     ],
+     "pontos": 23.5,
+     "jogou": true,
+     "tinha_jogo": true,
+     "linha": {
+      "min": 29,
+      "pts": 16,
+      "res": 2,
+      "ast": 5,
+      "rb": 1,
+      "dl": 0,
+      "per": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": 3,
+   "nome": "Queta's magic",
+   "abrev": "QM",
+   "pontos": 336.5,
+   "jogos": 5,
+   "jogadores": [
+    {
+     "id": 4431678,
+     "nome": "Tyrese Maxey",
+     "nba": "PHI",
+     "lugar": 12,
+     "posicoes": [
+      0,
+      1,
+      5,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 3908809,
+     "nome": "Donovan Mitchell",
+     "nba": "CLE",
+     "lugar": 11,
+     "posicoes": [
+      0,
+      1,
+      5,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 5041939,
+     "nome": "Cooper Flagg",
+     "nba": "DAL",
+     "lugar": 3,
+     "posicoes": [
+      2,
+      3,
+      6,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 4701230,
+     "nome": "Jalen Johnson",
+     "nba": "ATL",
+     "lugar": 6,
+     "posicoes": [
+      3,
+      6,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 5104157,
+     "nome": "Victor Wembanyama",
+     "nba": "SA",
+     "lugar": 11,
+     "posicoes": [
+      4,
+      11
+     ],
+     "pontos": 120.0,
+     "jogou": true,
+     "tinha_jogo": true,
+     "linha": {
+      "min": 39,
+      "pts": 46,
+      "res": 15,
+      "ast": 8,
+      "rb": 3,
+      "dl": 3,
+      "per": 2
+     }
+    },
+    {
+     "id": 3934672,
+     "nome": "Jalen Brunson",
+     "nba": "NY",
+     "lugar": 12,
+     "posicoes": [
+      0,
+      5,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 4397424,
+     "nome": "Neemias Queta",
+     "nba": "BOS",
+     "lugar": 4,
+     "posicoes": [
+      4,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": true
+    },
+    {
+     "id": 3078576,
+     "nome": "Derrick White",
+     "nba": "BOS",
+     "lugar": 0,
+     "posicoes": [
+      0,
+      1,
+      5,
+      11
+     ],
+     "pontos": 32.0,
+     "jogou": true,
+     "tinha_jogo": true,
+     "linha": {
+      "min": 36,
+      "pts": 22,
+      "res": 0,
+      "ast": 4,
+      "rb": 1,
+      "dl": 0,
+      "per": 2
+     }
+    },
+    {
+     "id": 3136195,
+     "nome": "Karl-Anthony Towns",
+     "nba": "NY",
+     "lugar": 11,
+     "posicoes": [
+      4,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 5142620,
+     "nome": "Darius Acuff Jr.",
+     "nba": "SAC",
+     "lugar": 5,
+     "posicoes": [
+      0,
+      5,
+      11
+     ],
+     "pontos": 65.5,
+     "jogou": true,
+     "tinha_jogo": true,
+     "linha": {
+      "min": 38,
+      "pts": 36,
+      "res": 5,
+      "ast": 5,
+      "rb": 2,
+      "dl": 0,
+      "per": 3
+     }
+    },
+    {
+     "id": 4684740,
+     "nome": "Amen Thompson",
+     "nba": "HOU",
+     "lugar": 1,
+     "posicoes": [
+      1,
+      2,
+      5,
+      6,
+      11
+     ],
+     "pontos": 68.0,
+     "jogou": true,
+     "tinha_jogo": true,
+     "linha": {
+      "min": 38,
+      "pts": 31,
+      "res": 7,
+      "ast": 1,
+      "rb": 0,
+      "dl": 1,
+      "per": 0
+     }
+    },
+    {
+     "id": 4431671,
+     "nome": "Jaden McDaniels",
+     "nba": "MIN",
+     "lugar": 12,
+     "posicoes": [
+      2,
+      3,
+      6,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 3202,
+     "nome": "Kevin Durant",
+     "nba": "HOU",
+     "lugar": 2,
+     "posicoes": [
+      2,
+      3,
+      6,
+      11
+     ],
+     "pontos": 51.0,
+     "jogou": true,
+     "tinha_jogo": true,
+     "linha": {
+      "min": 38,
+      "pts": 26,
+      "res": 3,
+      "ast": 6,
+      "rb": 1,
+      "dl": 1,
+      "per": 1
+     }
+    }
+   ]
+  },
+  {
+   "id": 4,
+   "nome": "Mike's FAKE Team",
+   "abrev": "FAKE",
+   "pontos": 7.5,
+   "jogos": 1,
+   "jogadores": [
+    {
+     "id": 4396818,
+     "nome": "Jordan Miller",
+     "nba": "LAC",
+     "lugar": 2,
+     "posicoes": [
+      2,
+      6,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": true
+    },
+    {
+     "id": 5242496,
+     "nome": "Noa Essengue",
+     "nba": "CHI",
+     "lugar": 3,
+     "posicoes": [
+      3,
+      6,
+      11
+     ],
+     "pontos": 7.5,
+     "jogou": true,
+     "tinha_jogo": true,
+     "linha": {
+      "min": 15,
+      "pts": 4,
+      "res": 3,
+      "ast": 1,
+      "rb": 1,
+      "dl": 0,
+      "per": 1
+     }
+    },
+    {
+     "id": 3934673,
+     "nome": "Donte DiVincenzo",
+     "nba": "MIN",
+     "lugar": 1,
+     "posicoes": [
+      0,
+      1,
+      5,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 4433569,
+     "nome": "Johni Broome",
+     "nba": "MIN",
+     "lugar": 6,
+     "posicoes": [
+      3,
+      6,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 4397886,
+     "nome": "Charles Bassey",
+     "nba": "GS",
+     "lugar": 4,
+     "posicoes": [
+      4,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 4432171,
+     "nome": "Moses Moody",
+     "nba": "GS",
+     "lugar": 5,
+     "posicoes": [
+      1,
+      2,
+      5,
+      6,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 5211983,
+     "nome": "Pacome Dadiet",
+     "nba": "NY",
+     "lugar": 11,
+     "posicoes": [
+      2,
+      6,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 5105553,
+     "nome": "Julian Phillips",
+     "nba": "HOU",
+     "lugar": 11,
+     "posicoes": [
+      2,
+      6,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": true
+    },
+    {
+     "id": 5217746,
+     "nome": "Yang Hansen",
+     "nba": "POR",
+     "lugar": 11,
+     "posicoes": [
+      4,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 4398390,
+     "nome": "Jalen Pickett",
+     "nba": "LAC",
+     "lugar": 0,
+     "posicoes": [
+      0,
+      1,
+      5,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": true
+    },
+    {
+     "id": 2999547,
+     "nome": "Gary Harris",
+     "nba": "FA",
+     "lugar": 12,
+     "posicoes": [
+      1,
+      5,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 5239561,
+     "nome": "Jase Richardson",
+     "nba": "ORL",
+     "lugar": 12,
+     "posicoes": [
+      1,
+      5,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": false
+    },
+    {
+     "id": 3136777,
+     "nome": "Jae'Sean Tate",
+     "nba": "HOU",
+     "lugar": 12,
+     "posicoes": [
+      2,
+      6,
+      11
+     ],
+     "pontos": 0.0,
+     "jogou": false,
+     "tinha_jogo": true
+    }
+   ]
+  }
+ ]
+}

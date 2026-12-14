@@ -6,7 +6,7 @@
    "id": 1,
    "nome": "Portela Lakers",
    "abrev": "PTL",
-   "pontos": 259.0,
+   "pontos": 255.0,
    "jogos": 6,
    "jogadores": [
     {
@@ -87,7 +87,7 @@
       6,
       11
      ],
-     "pontos": 31.5,
+     "pontos": 27.5,
      "jogou": true,
      "tinha_jogo": true,
      "linha": {
@@ -96,7 +96,7 @@
       "res": 14,
       "ast": 2,
       "rb": 0,
-      "dl": 1,
+      "dl": 0,
       "per": 2
      }
     },
@@ -274,7 +274,7 @@
    "id": 2,
    "nome": "Lisbon Lebron’s",
    "abrev": "Ll",
-   "pontos": 353.0,
+   "pontos": 354.0,
    "jogos": 6,
    "jogadores": [
     {
@@ -302,13 +302,13 @@
       6,
       11
      ],
-     "pontos": 68.0,
+     "pontos": 69.0,
      "jogou": true,
      "tinha_jogo": true,
      "linha": {
       "min": 33,
       "pts": 23,
-      "res": 16,
+      "res": 17,
       "ast": 7,
       "rb": 1,
       "dl": 1,
