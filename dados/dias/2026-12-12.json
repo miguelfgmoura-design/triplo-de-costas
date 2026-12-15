@@ -800,7 +800,7 @@
    "id": 4,
    "nome": "Mike's FAKE Team",
    "abrev": "FAKE",
-   "pontos": 46.0,
+   "pontos": 47.0,
    "jogos": 2,
    "jogadores": [
     {
@@ -878,13 +878,13 @@
       4,
       11
      ],
-     "pontos": 34.5,
+     "pontos": 35.5,
      "jogou": true,
      "tinha_jogo": true,
      "linha": {
       "min": 24,
       "pts": 12,
-      "res": 7,
+      "res": 8,
       "ast": 3,
       "rb": 1,
       "dl": 1,
