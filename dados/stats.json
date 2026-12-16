@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-15T09:59:13+00:00",
+ "atualizado_em": "2026-12-16T09:10:51+00:00",
  "liga": {
   "nome": "Triplo de Costas",
   "formato": "Pontos acumulados na época, sem confrontos semanais",
@@ -15,8 +15,8 @@
   },
   "limite_total_jogos": 820
  },
- "ultimo_dia_fechado": "2026-12-14",
- "dia_de_referencia": "2026-12-14",
+ "ultimo_dia_fechado": "2026-12-15",
+ "dia_de_referencia": "2026-12-15",
  "dia_de_referencia_e_ontem": true,
  "verificacao": {
   "bate_certo": true,
@@ -28,33 +28,33 @@
     "id": 1,
     "nome": "Portela Lakers",
     "abrev": "PTL",
-    "pontos": 14535.0,
+    "pontos": 14578.5,
     "diferenca_lider": 0.0,
-    "pontos_ontem": 325.0,
-    "jogos_ontem": 6,
-    "ritmo_7_dias": 264.1,
+    "pontos_ontem": 43.5,
+    "jogos_ontem": 1,
+    "ritmo_7_dias": 210.4,
     "lugar": 1
    },
    {
     "id": 3,
     "nome": "Queta's magic",
     "abrev": "QM",
-    "pontos": 14435.0,
-    "diferenca_lider": -100.0,
-    "pontos_ontem": 337.5,
-    "jogos_ontem": 6,
-    "ritmo_7_dias": 229.8,
+    "pontos": 14563.0,
+    "diferenca_lider": -15.5,
+    "pontos_ontem": 128.0,
+    "jogos_ontem": 2,
+    "ritmo_7_dias": 215.5,
     "lugar": 2
    },
    {
     "id": 2,
     "nome": "Lisbon Lebron’s",
     "abrev": "Ll",
-    "pontos": 14158.5,
-    "diferenca_lider": -376.5,
-    "pontos_ontem": 299.5,
-    "jogos_ontem": 5,
-    "ritmo_7_dias": 239.5,
+    "pontos": 14227.0,
+    "diferenca_lider": -351.5,
+    "pontos_ontem": 68.5,
+    "jogos_ontem": 2,
+    "ritmo_7_dias": 235.6,
     "lugar": 3
    }
   ],
@@ -62,35 +62,35 @@
    {
     "id": 1,
     "nome": "Portela Lakers",
-    "total_previsto": 42758,
+    "total_previsto": 42683,
     "intervalo_80": [
-     40610,
-     44763
+     40542,
+     44700
     ],
-    "probabilidade_titulo": 66.7,
-    "jogos_restantes_previstos": 527
+    "probabilidade_titulo": 66.6,
+    "jogos_restantes_previstos": 526
    },
    {
     "id": 2,
     "nome": "Lisbon Lebron’s",
-    "total_previsto": 41391,
+    "total_previsto": 41316,
     "intervalo_80": [
-     39338,
-     43382
+     39210,
+     43298
     ],
     "probabilidade_titulo": 23.7,
-    "jogos_restantes_previstos": 530
+    "jogos_restantes_previstos": 528
    },
    {
     "id": 3,
     "nome": "Queta's magic",
-    "total_previsto": 40514,
+    "total_previsto": 40527,
     "intervalo_80": [
-     38497,
-     42381
+     38548,
+     42376
     ],
-    "probabilidade_titulo": 9.7,
-    "jogos_restantes_previstos": 516
+    "probabilidade_titulo": 9.8,
+    "jogos_restantes_previstos": 513
    }
   ],
   "simulacoes": 10000,
@@ -151,7 +151,8 @@
     "2026-12-11",
     "2026-12-12",
     "2026-12-13",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
    ],
    "series": [
     {
@@ -214,7 +215,8 @@
       13777.5,
       14032.5,
       14210.0,
-      14535.0
+      14535.0,
+      14578.5
      ]
     },
     {
@@ -277,7 +279,8 @@
       13264.5,
       13618.5,
       13859.0,
-      14158.5
+      14158.5,
+      14227.0
      ]
     },
     {
@@ -340,7 +343,8 @@
       13541.5,
       13761.0,
       14097.5,
-      14435.0
+      14435.0,
+      14563.0
      ]
     }
    ]
@@ -351,18 +355,18 @@
    {
     "id": 1,
     "nome": "Portela Lakers",
-    "jogos_feitos": 293,
+    "jogos_feitos": 294,
     "pontos_por_jogo": 49.6,
     "banco": {
-     "ontem_no_banco": 123.5,
-     "ontem_perdidos": 123.5,
+     "ontem_no_banco": 0,
+     "ontem_perdidos": 0.0,
      "epoca_no_banco": 821.0,
      "epoca_perdidos": 604.0
     },
     "vagas": {
-     "por_dia_sem_jogo": 4.4,
+     "por_dia_sem_jogo": 4.5,
      "epoca_evitaveis": 12,
-     "ontem_evitaveis": 3
+     "ontem_evitaveis": 0
     },
     "jogos_falhados": {
      "total": 38,
@@ -382,13 +386,13 @@
      ]
     },
     "limite_de_jogos": {
-     "usados": 293,
+     "usados": 294,
      "limite": 820,
-     "restantes": 527,
-     "dias_com_jogos_restantes": 110,
-     "jogos_por_dia_ate_agora": 5.63,
-     "jogos_por_dia_para_chegar_ao_fim": 4.79,
-     "esgota_em": "2027-03-25",
+     "restantes": 526,
+     "dias_com_jogos_restantes": 109,
+     "jogos_por_dia_ate_agora": 5.55,
+     "jogos_por_dia_para_chegar_ao_fim": 4.83,
+     "esgota_em": "2027-03-27",
      "sobram_no_fim": 0,
      "por_posicao": [
       {
@@ -413,7 +417,7 @@
       },
       {
        "posicao": "C",
-       "usados": 39,
+       "usados": 40,
        "limite": 82
       },
       {
@@ -437,18 +441,18 @@
    {
     "id": 2,
     "nome": "Lisbon Lebron’s",
-    "jogos_feitos": 290,
-    "pontos_por_jogo": 48.8,
+    "jogos_feitos": 292,
+    "pontos_por_jogo": 48.7,
     "banco": {
-     "ontem_no_banco": 0,
-     "ontem_perdidos": 0.0,
-     "epoca_no_banco": 424.5,
-     "epoca_perdidos": 340.5
+     "ontem_no_banco": 31.5,
+     "ontem_perdidos": 31.5,
+     "epoca_no_banco": 456.0,
+     "epoca_perdidos": 372.0
     },
     "vagas": {
-     "por_dia_sem_jogo": 4.4,
-     "epoca_evitaveis": 6,
-     "ontem_evitaveis": 0
+     "por_dia_sem_jogo": 4.5,
+     "epoca_evitaveis": 7,
+     "ontem_evitaveis": 1
     },
     "jogos_falhados": {
      "total": 52,
@@ -468,13 +472,13 @@
      ]
     },
     "limite_de_jogos": {
-     "usados": 290,
+     "usados": 292,
      "limite": 820,
-     "restantes": 530,
-     "dias_com_jogos_restantes": 110,
-     "jogos_por_dia_ate_agora": 5.58,
-     "jogos_por_dia_para_chegar_ao_fim": 4.82,
-     "esgota_em": "2027-03-27",
+     "restantes": 528,
+     "dias_com_jogos_restantes": 109,
+     "jogos_por_dia_ate_agora": 5.51,
+     "jogos_por_dia_para_chegar_ao_fim": 4.84,
+     "esgota_em": "2027-03-28",
      "sobram_no_fim": 0,
      "por_posicao": [
       {
@@ -504,12 +508,12 @@
       },
       {
        "posicao": "G",
-       "usados": 34,
+       "usados": 35,
        "limite": 82
       },
       {
        "posicao": "F",
-       "usados": 31,
+       "usados": 32,
        "limite": 82
       },
       {
@@ -523,18 +527,18 @@
    {
     "id": 3,
     "nome": "Queta's magic",
-    "jogos_feitos": 305,
-    "pontos_por_jogo": 47.3,
+    "jogos_feitos": 307,
+    "pontos_por_jogo": 47.4,
     "banco": {
-     "ontem_no_banco": 112.5,
-     "ontem_perdidos": 112.5,
+     "ontem_no_banco": 0,
+     "ontem_perdidos": 0.0,
      "epoca_no_banco": 457.0,
      "epoca_perdidos": 340.5
     },
     "vagas": {
-     "por_dia_sem_jogo": 4.1,
+     "por_dia_sem_jogo": 4.2,
      "epoca_evitaveis": 7,
-     "ontem_evitaveis": 3
+     "ontem_evitaveis": 0
     },
     "jogos_falhados": {
      "total": 16,
@@ -554,13 +558,13 @@
      ]
     },
     "limite_de_jogos": {
-     "usados": 305,
+     "usados": 307,
      "limite": 820,
-     "restantes": 515,
-     "dias_com_jogos_restantes": 110,
-     "jogos_por_dia_ate_agora": 5.87,
-     "jogos_por_dia_para_chegar_ao_fim": 4.68,
-     "esgota_em": "2027-03-19",
+     "restantes": 513,
+     "dias_com_jogos_restantes": 109,
+     "jogos_por_dia_ate_agora": 5.79,
+     "jogos_por_dia_para_chegar_ao_fim": 4.71,
+     "esgota_em": "2027-03-21",
      "sobram_no_fim": 0,
      "por_posicao": [
       {
@@ -600,7 +604,7 @@
       },
       {
        "posicao": "UT",
-       "usados": 61,
+       "usados": 63,
        "limite": 246
       }
      ]
@@ -609,111 +613,111 @@
   ]
  },
  "destaques": {
-  "dia": "2026-12-14",
+  "dia": "2026-12-15",
   "mvp": {
-   "nome": "Giannis Antetokounmpo",
-   "equipa": "Lisbon Lebron’s",
-   "nba": "MIA",
-   "pontos": 87.5,
-   "media_epoca": 70.67,
-   "diferenca_media": 16.8,
+   "nome": "Victor Wembanyama",
+   "equipa": "Queta's magic",
+   "nba": "SA",
+   "pontos": 77.0,
+   "media_epoca": 82.66,
+   "diferenca_media": -5.7,
    "linha": {
-    "min": 33,
-    "pts": 28,
-    "res": 13,
-    "ast": 10,
-    "rb": 1,
-    "dl": 1,
-    "per": 4
+    "min": 31,
+    "pts": 39,
+    "res": 12,
+    "ast": 1,
+    "rb": 2,
+    "dl": 0,
+    "per": 1
    }
   },
   "flop": {
-   "nome": "Karl-Anthony Towns",
-   "equipa": "Queta's magic",
-   "nba": "NY",
-   "pontos": 45.5,
-   "media_epoca": 57.44,
-   "diferenca_media": -11.9,
+   "nome": "Nikola Jokic",
+   "equipa": "Portela Lakers",
+   "nba": "DEN",
+   "pontos": 43.5,
+   "media_epoca": 69.56,
+   "diferenca_media": -26.1,
    "linha": {
-    "min": 28,
-    "pts": 17,
-    "res": 13,
-    "ast": 2,
-    "rb": 0,
+    "min": 34,
+    "pts": 30,
+    "res": 5,
+    "ast": 6,
+    "rb": 1,
     "dl": 0,
-    "per": 1
+    "per": 2
    }
   },
   "por_equipa": [
    {
     "equipa": "Portela Lakers",
     "mvp": {
-     "nome": "Walker Kessler",
+     "nome": "Nikola Jokic",
      "equipa": "Portela Lakers",
-     "nba": "LAL",
-     "pontos": 71.0,
-     "media_epoca": 50.67,
-     "diferenca_media": 20.3,
+     "nba": "DEN",
+     "pontos": 43.5,
+     "media_epoca": 69.56,
+     "diferenca_media": -26.1,
      "linha": {
       "min": 34,
-      "pts": 10,
-      "res": 10,
-      "ast": 2,
-      "rb": 2,
-      "dl": 6,
-      "per": 0
+      "pts": 30,
+      "res": 5,
+      "ast": 6,
+      "rb": 1,
+      "dl": 0,
+      "per": 2
      }
     },
     "flop": {
-     "nome": "Anthony Davis",
+     "nome": "Nikola Jokic",
      "equipa": "Portela Lakers",
-     "nba": "WSH",
-     "pontos": 53.5,
-     "media_epoca": 61.26,
-     "diferenca_media": -7.8,
+     "nba": "DEN",
+     "pontos": 43.5,
+     "media_epoca": 69.56,
+     "diferenca_media": -26.1,
      "linha": {
-      "min": 33,
-      "pts": 25,
-      "res": 13,
-      "ast": 1,
-      "rb": 0,
+      "min": 34,
+      "pts": 30,
+      "res": 5,
+      "ast": 6,
+      "rb": 1,
       "dl": 0,
-      "per": 1
+      "per": 2
      }
     }
    },
    {
     "equipa": "Lisbon Lebron’s",
     "mvp": {
-     "nome": "Giannis Antetokounmpo",
+     "nome": "Deni Avdija",
      "equipa": "Lisbon Lebron’s",
-     "nba": "MIA",
-     "pontos": 87.5,
-     "media_epoca": 70.67,
-     "diferenca_media": 16.8,
+     "nba": "POR",
+     "pontos": 38.0,
+     "media_epoca": 48.56,
+     "diferenca_media": -10.6,
      "linha": {
-      "min": 33,
-      "pts": 28,
-      "res": 13,
-      "ast": 10,
+      "min": 37,
+      "pts": 25,
+      "res": 3,
+      "ast": 6,
       "rb": 1,
-      "dl": 1,
-      "per": 4
+      "dl": 2,
+      "per": 5
      }
     },
     "flop": {
-     "nome": "LeBron James",
+     "nome": "Jamal Murray",
      "equipa": "Lisbon Lebron’s",
-     "nba": "PHI",
-     "pontos": 37.0,
-     "media_epoca": 45.14,
-     "diferenca_media": -8.1,
+     "nba": "DEN",
+     "pontos": 30.5,
+     "media_epoca": 52.26,
+     "diferenca_media": -21.8,
      "linha": {
-      "min": 29,
-      "pts": 14,
-      "res": 1,
-      "ast": 6,
-      "rb": 3,
+      "min": 33,
+      "pts": 20,
+      "res": 2,
+      "ast": 2,
+      "rb": 1,
       "dl": 1,
       "per": 3
      }
@@ -722,35 +726,35 @@
    {
     "equipa": "Queta's magic",
     "mvp": {
-     "nome": "Cooper Flagg",
+     "nome": "Victor Wembanyama",
      "equipa": "Queta's magic",
-     "nba": "DAL",
-     "pontos": 83.0,
-     "media_epoca": 59.98,
-     "diferenca_media": 23.0,
+     "nba": "SA",
+     "pontos": 77.0,
+     "media_epoca": 82.66,
+     "diferenca_media": -5.7,
      "linha": {
-      "min": 38,
-      "pts": 35,
-      "res": 7,
-      "ast": 11,
+      "min": 31,
+      "pts": 39,
+      "res": 12,
+      "ast": 1,
       "rb": 2,
-      "dl": 1,
-      "per": 4
+      "dl": 0,
+      "per": 1
      }
     },
     "flop": {
-     "nome": "Karl-Anthony Towns",
+     "nome": "Victor Wembanyama",
      "equipa": "Queta's magic",
-     "nba": "NY",
-     "pontos": 45.5,
-     "media_epoca": 57.44,
-     "diferenca_media": -11.9,
+     "nba": "SA",
+     "pontos": 77.0,
+     "media_epoca": 82.66,
+     "diferenca_media": -5.7,
      "linha": {
-      "min": 28,
-      "pts": 17,
-      "res": 13,
-      "ast": 2,
-      "rb": 0,
+      "min": 31,
+      "pts": 39,
+      "res": 12,
+      "ast": 1,
+      "rb": 2,
       "dl": 0,
       "per": 1
      }
@@ -759,174 +763,157 @@
   ],
   "top5": [
    {
-    "nome": "Giannis Antetokounmpo",
-    "equipa": "Lisbon Lebron’s",
-    "nba": "MIA",
-    "pontos": 87.5,
-    "media_epoca": 70.67,
-    "diferenca_media": 16.8,
-    "linha": {
-     "min": 33,
-     "pts": 28,
-     "res": 13,
-     "ast": 10,
-     "rb": 1,
-     "dl": 1,
-     "per": 4
-    }
-   },
-   {
-    "nome": "Cooper Flagg",
+    "nome": "Victor Wembanyama",
     "equipa": "Queta's magic",
-    "nba": "DAL",
-    "pontos": 83.0,
-    "media_epoca": 59.98,
-    "diferenca_media": 23.0,
+    "nba": "SA",
+    "pontos": 77.0,
+    "media_epoca": 82.66,
+    "diferenca_media": -5.7,
     "linha": {
-     "min": 38,
-     "pts": 35,
-     "res": 7,
-     "ast": 11,
+     "min": 31,
+     "pts": 39,
+     "res": 12,
+     "ast": 1,
      "rb": 2,
-     "dl": 1,
+     "dl": 0,
+     "per": 1
+    }
+   },
+   {
+    "nome": "Donovan Mitchell",
+    "equipa": "Queta's magic",
+    "nba": "CLE",
+    "pontos": 51.0,
+    "media_epoca": 48.46,
+    "diferenca_media": 2.5,
+    "linha": {
+     "min": 36,
+     "pts": 23,
+     "res": 6,
+     "ast": 7,
+     "rb": 4,
+     "dl": 0,
      "per": 4
     }
    },
    {
-    "nome": "Amen Thompson",
-    "equipa": "Queta's magic",
-    "nba": "HOU",
-    "pontos": 76.0,
-    "media_epoca": 44.78,
-    "diferenca_media": 31.2,
-    "linha": {
-     "min": 42,
-     "pts": 26,
-     "res": 17,
-     "ast": 6,
-     "rb": 0,
-     "dl": 1,
-     "per": 3
-    }
-   },
-   {
-    "nome": "Stephen Curry",
-    "equipa": "Lisbon Lebron’s",
-    "nba": "GS",
-    "pontos": 72.5,
-    "media_epoca": 50.43,
-    "diferenca_media": 22.1,
-    "linha": {
-     "min": 33,
-     "pts": 40,
-     "res": 4,
-     "ast": 3,
-     "rb": 0,
-     "dl": 1,
-     "per": 0
-    }
-   },
-   {
-    "nome": "Walker Kessler",
+    "nome": "Nikola Jokic",
     "equipa": "Portela Lakers",
-    "nba": "LAL",
-    "pontos": 71.0,
-    "media_epoca": 50.67,
-    "diferenca_media": 20.3,
+    "nba": "DEN",
+    "pontos": 43.5,
+    "media_epoca": 69.56,
+    "diferenca_media": -26.1,
     "linha": {
      "min": 34,
-     "pts": 10,
-     "res": 10,
+     "pts": 30,
+     "res": 5,
+     "ast": 6,
+     "rb": 1,
+     "dl": 0,
+     "per": 2
+    }
+   },
+   {
+    "nome": "Deni Avdija",
+    "equipa": "Lisbon Lebron’s",
+    "nba": "POR",
+    "pontos": 38.0,
+    "media_epoca": 48.56,
+    "diferenca_media": -10.6,
+    "linha": {
+     "min": 37,
+     "pts": 25,
+     "res": 3,
+     "ast": 6,
+     "rb": 1,
+     "dl": 2,
+     "per": 5
+    }
+   },
+   {
+    "nome": "Jamal Murray",
+    "equipa": "Lisbon Lebron’s",
+    "nba": "DEN",
+    "pontos": 30.5,
+    "media_epoca": 52.26,
+    "diferenca_media": -21.8,
+    "linha": {
+     "min": 33,
+     "pts": 20,
+     "res": 2,
      "ast": 2,
-     "rb": 2,
-     "dl": 6,
-     "per": 0
+     "rb": 1,
+     "dl": 1,
+     "per": 3
     }
    }
   ],
   "flops": [
    {
-    "nome": "Karl-Anthony Towns",
-    "equipa": "Queta's magic",
-    "nba": "NY",
-    "pontos": 45.5,
-    "media_epoca": 57.44,
-    "diferenca_media": -11.9,
+    "nome": "Nikola Jokic",
+    "equipa": "Portela Lakers",
+    "nba": "DEN",
+    "pontos": 43.5,
+    "media_epoca": 69.56,
+    "diferenca_media": -26.1,
     "linha": {
-     "min": 28,
-     "pts": 17,
-     "res": 13,
-     "ast": 2,
-     "rb": 0,
+     "min": 34,
+     "pts": 30,
+     "res": 5,
+     "ast": 6,
+     "rb": 1,
      "dl": 0,
-     "per": 1
+     "per": 2
     }
    },
    {
-    "nome": "LeBron James",
+    "nome": "Jamal Murray",
     "equipa": "Lisbon Lebron’s",
-    "nba": "PHI",
-    "pontos": 37.0,
-    "media_epoca": 45.14,
-    "diferenca_media": -8.1,
+    "nba": "DEN",
+    "pontos": 30.5,
+    "media_epoca": 52.26,
+    "diferenca_media": -21.8,
     "linha": {
-     "min": 29,
-     "pts": 14,
-     "res": 1,
-     "ast": 6,
-     "rb": 3,
+     "min": 33,
+     "pts": 20,
+     "res": 2,
+     "ast": 2,
+     "rb": 1,
      "dl": 1,
      "per": 3
     }
    },
    {
-    "nome": "Anthony Davis",
-    "equipa": "Portela Lakers",
-    "nba": "WSH",
-    "pontos": 53.5,
-    "media_epoca": 61.26,
-    "diferenca_media": -7.8,
-    "linha": {
-     "min": 33,
-     "pts": 25,
-     "res": 13,
-     "ast": 1,
-     "rb": 0,
-     "dl": 0,
-     "per": 1
-    }
-   },
-   {
-    "nome": "Zion Williamson",
+    "nome": "Deni Avdija",
     "equipa": "Lisbon Lebron’s",
-    "nba": "NO",
-    "pontos": 45.0,
-    "media_epoca": 51.23,
-    "diferenca_media": -6.2,
+    "nba": "POR",
+    "pontos": 38.0,
+    "media_epoca": 48.56,
+    "diferenca_media": -10.6,
     "linha": {
-     "min": 34,
-     "pts": 24,
-     "res": 5,
-     "ast": 3,
-     "rb": 0,
-     "dl": 2,
-     "per": 1
-    }
-   },
-   {
-    "nome": "Scottie Barnes",
-    "equipa": "Portela Lakers",
-    "nba": "TOR",
-    "pontos": 58.0,
-    "media_epoca": 63.79,
-    "diferenca_media": -5.8,
-    "linha": {
-     "min": 36,
-     "pts": 29,
-     "res": 6,
+     "min": 37,
+     "pts": 25,
+     "res": 3,
      "ast": 6,
      "rb": 1,
-     "dl": 1,
+     "dl": 2,
+     "per": 5
+    }
+   },
+   {
+    "nome": "Victor Wembanyama",
+    "equipa": "Queta's magic",
+    "nba": "SA",
+    "pontos": 77.0,
+    "media_epoca": 82.66,
+    "diferenca_media": -5.7,
+    "linha": {
+     "min": 31,
+     "pts": 39,
+     "res": 12,
+     "ast": 1,
+     "rb": 2,
+     "dl": 0,
      "per": 1
     }
    }
@@ -980,15 +967,6 @@
     "variacao": -33.3
    },
    {
-    "nome": "Nikola Jokic",
-    "equipa": "Portela Lakers",
-    "nba": "DEN",
-    "media_7_dias": 48.2,
-    "jogos_7_dias": 2,
-    "media_referencia": 67.8,
-    "variacao": -19.6
-   },
-   {
     "nome": "Domantas Sabonis",
     "equipa": "Portela Lakers",
     "nba": "SAC",
@@ -996,6 +974,15 @@
     "jogos_7_dias": 2,
     "media_referencia": 39.5,
     "variacao": -19.5
+   },
+   {
+    "nome": "Nikola Jokic",
+    "equipa": "Portela Lakers",
+    "nba": "DEN",
+    "media_7_dias": 46.7,
+    "jogos_7_dias": 3,
+    "media_referencia": 66.0,
+    "variacao": -19.3
    },
    {
     "nome": "LeBron James",
@@ -1012,16 +999,9 @@
     {
      "nome": "Victor Wembanyama",
      "equipa": "Queta's magic",
-     "jogos": 24,
-     "total": 1989.5,
-     "media": 82.9
-    },
-    {
-     "nome": "Nikola Jokic",
-     "equipa": "Portela Lakers",
-     "jogos": 23,
-     "total": 1626.0,
-     "media": 70.7
+     "jogos": 25,
+     "total": 2066.5,
+     "media": 82.7
     },
     {
      "nome": "Giannis Antetokounmpo",
@@ -1029,6 +1009,13 @@
      "jogos": 23,
      "total": 1625.5,
      "media": 70.7
+    },
+    {
+     "nome": "Nikola Jokic",
+     "equipa": "Portela Lakers",
+     "jogos": 24,
+     "total": 1669.5,
+     "media": 69.6
     },
     {
      "nome": "Scottie Barnes",
@@ -1097,7 +1084,7 @@
      "total": 144.5,
      "estado": null,
      "em_waiver": false,
-     "jogos_proximos_7_dias": 3
+     "jogos_proximos_7_dias": 4
     },
     {
      "nome": "Cedric Coward",
@@ -1138,7 +1125,7 @@
      "total": 172.0,
      "estado": null,
      "em_waiver": false,
-     "jogos_proximos_7_dias": 3
+     "jogos_proximos_7_dias": 4
     },
     {
      "nome": "Keyonte George",
@@ -1167,7 +1154,21 @@
      "total": 268.0,
      "estado": null,
      "em_waiver": false,
-     "jogos_proximos_7_dias": 3
+     "jogos_proximos_7_dias": 4
+    },
+    {
+     "nome": "Stephon Castle",
+     "nba": "SA",
+     "posicoes": [
+      "PG",
+      "SG"
+     ],
+     "media": 49.0,
+     "jogos": 5,
+     "total": 245.0,
+     "estado": null,
+     "em_waiver": false,
+     "jogos_proximos_7_dias": 4
     },
     {
      "nome": "Joel Embiid",
@@ -1181,20 +1182,6 @@
      "estado": null,
      "em_waiver": false,
      "jogos_proximos_7_dias": 2
-    },
-    {
-     "nome": "Brandon Ingram",
-     "nba": "LAC",
-     "posicoes": [
-      "SF",
-      "PF"
-     ],
-     "media": 47.5,
-     "jogos": 4,
-     "total": 190.0,
-     "estado": null,
-     "em_waiver": false,
-     "jogos_proximos_7_dias": 4
     },
     {
      "nome": "Moussa Diabate",
@@ -1221,7 +1208,7 @@
      "total": 276.5,
      "estado": null,
      "em_waiver": false,
-     "jogos_proximos_7_dias": 3
+     "jogos_proximos_7_dias": 4
     }
    ]
   },
@@ -1247,16 +1234,6 @@
     "fora_da_epoca": false
    },
    {
-    "nome": "RJ Barrett",
-    "equipa": "Lisbon Lebron’s",
-    "nba": "TOR",
-    "estado": "Dia a dia",
-    "lugar": "Banco",
-    "em_posicao_ativa": false,
-    "regresso": null,
-    "fora_da_epoca": false
-   },
-   {
     "nome": "Tyrese Haliburton",
     "equipa": "Lisbon Lebron’s",
     "nba": "IND",
@@ -1271,8 +1248,8 @@
     "equipa": "Portela Lakers",
     "nba": "MIN",
     "estado": "Fora",
-    "lugar": "Banco",
-    "em_posicao_ativa": false,
+    "lugar": "UT",
+    "em_posicao_ativa": true,
     "regresso": null,
     "fora_da_epoca": false
    },
@@ -1287,19 +1264,19 @@
     "fora_da_epoca": false
    },
    {
-    "nome": "Jayson Tatum",
+    "nome": "Luka Doncic",
     "equipa": "Portela Lakers",
-    "nba": "BOS",
+    "nba": "LAL",
     "estado": "Dia a dia",
-    "lugar": "SF",
+    "lugar": "Banco",
     "em_posicao_ativa": false,
     "regresso": null,
     "fora_da_epoca": false
    },
    {
-    "nome": "Luka Doncic",
-    "equipa": "Portela Lakers",
-    "nba": "LAL",
+    "nome": "Derrick White",
+    "equipa": "Queta's magic",
+    "nba": "BOS",
     "estado": "Dia a dia",
     "lugar": "PG",
     "em_posicao_ativa": false,
@@ -1319,10 +1296,6 @@
   ],
   "calendario": {
    "dias": [
-    {
-     "data": "2026-12-15",
-     "jogos_nba": 2
-    },
     {
      "data": "2026-12-16",
      "jogos_nba": 13
@@ -1346,6 +1319,10 @@
     {
      "data": "2026-12-21",
      "jogos_nba": 10
+    },
+    {
+     "data": "2026-12-22",
+     "jogos_nba": 3
     }
    ],
    "dias_com_mais_jogos": [
@@ -1368,11 +1345,6 @@
      "total": 46,
      "utilizaveis": 46,
      "dias": [
-      {
-       "data": "2026-12-15",
-       "jogos": 3,
-       "utilizaveis": 3
-      },
       {
        "data": "2026-12-16",
        "jogos": 9,
@@ -1402,19 +1374,19 @@
        "data": "2026-12-21",
        "jogos": 8,
        "utilizaveis": 8
+      },
+      {
+       "data": "2026-12-22",
+       "jogos": 3,
+       "utilizaveis": 3
       }
      ]
     },
     {
      "nome": "Portela Lakers",
-     "total": 44,
-     "utilizaveis": 42,
+     "total": 46,
+     "utilizaveis": 44,
      "dias": [
-      {
-       "data": "2026-12-15",
-       "jogos": 1,
-       "utilizaveis": 1
-      },
       {
        "data": "2026-12-16",
        "jogos": 11,
@@ -1444,19 +1416,19 @@
        "data": "2026-12-21",
        "jogos": 8,
        "utilizaveis": 8
+      },
+      {
+       "data": "2026-12-22",
+       "jogos": 3,
+       "utilizaveis": 3
       }
      ]
     },
     {
      "nome": "Queta's magic",
-     "total": 40,
-     "utilizaveis": 39,
+     "total": 39,
+     "utilizaveis": 38,
      "dias": [
-      {
-       "data": "2026-12-15",
-       "jogos": 2,
-       "utilizaveis": 2
-      },
       {
        "data": "2026-12-16",
        "jogos": 11,
@@ -1486,6 +1458,11 @@
        "data": "2026-12-21",
        "jogos": 7,
        "utilizaveis": 7
+      },
+      {
+       "data": "2026-12-22",
+       "jogos": 1,
+       "utilizaveis": 1
       }
      ]
     }
@@ -1552,8 +1529,8 @@
       "nome": "Queta's magic",
       "mvp": {
        "nome": "Victor Wembanyama",
-       "pontos": 348.0,
-       "jogos": 4
+       "pontos": 425.0,
+       "jogos": 5
       },
       "pior_decisao": {
        "data": "2026-12-10",
@@ -1728,11 +1705,22 @@
    {
     "nome": "Queta's magic",
     "jogador": "Victor Wembanyama",
-    "pontos": 1989.5,
+    "pontos": 2066.5,
+    "jogos": 25,
+    "pontos_por_jogo": 82.7,
+    "percentagem": 14.2,
+    "percentagem_3_melhores": 32.4,
+    "estado": null,
+    "ainda_no_plantel": true
+   },
+   {
+    "nome": "Portela Lakers",
+    "jogador": "Nikola Jokic",
+    "pontos": 1669.5,
     "jogos": 24,
-    "pontos_por_jogo": 82.9,
-    "percentagem": 13.8,
-    "percentagem_3_melhores": 32.2,
+    "pontos_por_jogo": 69.6,
+    "percentagem": 11.5,
+    "percentagem_3_melhores": 28.7,
     "estado": null,
     "ainda_no_plantel": true
    },
@@ -1742,19 +1730,8 @@
     "pontos": 1625.5,
     "jogos": 23,
     "pontos_por_jogo": 70.7,
-    "percentagem": 11.5,
-    "percentagem_3_melhores": 30.5,
-    "estado": null,
-    "ainda_no_plantel": true
-   },
-   {
-    "nome": "Portela Lakers",
-    "jogador": "Nikola Jokic",
-    "pontos": 1626.0,
-    "jogos": 23,
-    "pontos_por_jogo": 70.7,
-    "percentagem": 11.2,
-    "percentagem_3_melhores": 28.5,
+    "percentagem": 11.4,
+    "percentagem_3_melhores": 30.3,
     "estado": null,
     "ainda_no_plantel": true
    }
@@ -1765,16 +1742,16 @@
   "minimo_jogos": 5,
   "equipas": [
    {
-    "nome": "Lisbon Lebron’s",
-    "diferenca": 1.5
+    "nome": "Queta's magic",
+    "diferenca": 1.4
    },
    {
     "nome": "Portela Lakers",
-    "diferenca": 1.4
+    "diferenca": 1.3
    },
    {
-    "nome": "Queta's magic",
-    "diferenca": 1.4
+    "nome": "Lisbon Lebron’s",
+    "diferenca": 1.3
    }
   ],
   "surpresas": [
@@ -1782,10 +1759,10 @@
     "nome": "Victor Wembanyama",
     "equipa": "Queta's magic",
     "nba": "SA",
-    "media": 82.9,
+    "media": 82.7,
     "prevista": 65.7,
-    "diferenca": 17.2,
-    "jogos": 24
+    "diferenca": 16.9,
+    "jogos": 25
    },
    {
     "nome": "Scottie Barnes",
