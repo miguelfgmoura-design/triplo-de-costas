@@ -6,7 +6,7 @@
    "id": 1,
    "nome": "Portela Lakers",
    "abrev": "PTL",
-   "pontos": 255.0,
+   "pontos": 257.0,
    "jogos": 6,
    "jogadores": [
     {
@@ -202,13 +202,13 @@
       6,
       11
      ],
-     "pontos": 43.0,
+     "pontos": 45.0,
      "jogou": true,
      "tinha_jogo": true,
      "linha": {
       "min": 18,
       "pts": 18,
-      "res": 2,
+      "res": 3,
       "ast": 6,
       "rb": 1,
       "dl": 0,
