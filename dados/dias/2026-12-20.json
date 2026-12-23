@@ -209,10 +209,10 @@
       "min": 36,
       "pts": 20,
       "res": 15,
-      "ast": 3,
+      "ast": 4,
       "rb": 1,
       "dl": 0,
-      "per": 2
+      "per": 3
      }
     },
     {
@@ -275,7 +275,7 @@
    "id": 2,
    "nome": "Lisbon Lebron’s",
    "abrev": "Ll",
-   "pontos": 418.0,
+   "pontos": 417.0,
    "jogos": 8,
    "jogadores": [
     {
@@ -552,7 +552,7 @@
       6,
       11
      ],
-     "pontos": 32.5,
+     "pontos": 31.5,
      "jogou": true,
      "tinha_jogo": true,
      "linha": {
