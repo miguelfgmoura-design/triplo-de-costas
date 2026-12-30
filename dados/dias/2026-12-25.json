@@ -173,7 +173,7 @@
     {
      "id": 6583,
      "nome": "Anthony Davis",
-     "nba": "WSH",
+     "nba": "GS",
      "lugar": 6,
      "posicoes": [
       3,
@@ -183,7 +183,7 @@
      ],
      "pontos": 0.0,
      "jogou": false,
-     "tinha_jogo": false
+     "tinha_jogo": true
     },
     {
      "id": 4566434,
@@ -881,7 +881,7 @@
     {
      "id": 4432171,
      "nome": "Moses Moody",
-     "nba": "GS",
+     "nba": "WSH",
      "lugar": 5,
      "posicoes": [
       1,
@@ -892,7 +892,7 @@
      ],
      "pontos": 0.0,
      "jogou": false,
-     "tinha_jogo": true
+     "tinha_jogo": false
     },
     {
      "id": 5211983,
